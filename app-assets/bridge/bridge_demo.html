@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bridge round trip</title>
+  <style>
+    body { font-family: sans-serif; padding: 16px; line-height: 1.5; }
+    button { display: block; width: 100%; margin: 8px 0; padding: 12px; font-size: 16px; }
+    pre { background: #f4f4f4; padding: 8px; white-space: pre-wrap; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <!--
+    SOL-536 桥兼容层的最小验证页（仅 debug 入口加载）。
+    页面只使用 iOS 的调用方式 window.webkit.messageHandlers.<Name>.postMessage，
+    以及 solvely_h5 src/lib/nativeBridge.ts 的回调约定 window.__nativeBridgeResolvers.<Name>(message)。
+  -->
+  <h3>H5 → Native → H5</h3>
+  <div id="env"></div>
+  <button id="btnRequest">nativeOperationRequest (requestId)</button>
+  <button id="btnLegacy">nativeCall (legacy id)</button>
+  <button id="btnStream">stream request</button>
+  <button id="btnAction">fire-and-forget action</button>
+  <pre id="log"></pre>
+  <script>
+    (function () {
+      var HANDLER = 'BridgeDemo';
+      var logEl = document.getElementById('log');
+      var pending = {};
+      var seq = 0;
+
+      function log(text) { logEl.textContent = text + '\n' + logEl.textContent; }
+
+      document.getElementById('env').textContent =
+        'handler ready at script start: ' +
+        Boolean(window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers[HANDLER]);
+
+      window.__nativeBridgeResolvers = window.__nativeBridgeResolvers || {};
+      window.__nativeBridgeResolvers[HANDLER] = function (message) {
+        var id = message.requestId || message.id;
+        var entry = pending[id];
+        if (!entry) { log('unmatched callback ' + JSON.stringify(message)); return; }
+        if (message.stream && !message.done) { entry.chunks.push(message.data); return; }
+        delete pending[id];
+        var ok = message.success !== false && !message.error;
+        var value = message.requestId ? message.data : message.result;
+        log((ok ? 'PASS ' : 'FAIL ') + entry.label + ' -> ' + JSON.stringify(ok ? value : message.error) +
+          (entry.chunks.length ? ' chunks=' + JSON.stringify(entry.chunks) : ''));
+      };
+
+      function post(message, label, idField) {
+        var id = label + '-' + (++seq);
+        pending[id] = { label: label, chunks: [] };
+        message[idField] = id;
+        window.webkit.messageHandlers[HANDLER].postMessage(message);
+      }
+
+      document.getElementById('btnRequest').onclick = function () {
+        post({ type: 'request', operation: 'echo', payload: { text: 'hello', n: 1 } }, 'request', 'requestId');
+      };
+      document.getElementById('btnLegacy').onclick = function () {
+        post({ type: 'echo', payload: { text: 'legacy' } }, 'legacy', 'id');
+      };
+      document.getElementById('btnStream').onclick = function () {
+        post({ type: 'request', operation: 'stream', payload: { count: 3 } }, 'stream', 'requestId');
+      };
+      document.getElementById('btnAction').onclick = function () {
+        window.webkit.messageHandlers[HANDLER].postMessage({ type: 'toast', payload: { text: 'action received' } });
+        log('sent action');
+      };
+    })();
+  </script>
+</body>
+</html>

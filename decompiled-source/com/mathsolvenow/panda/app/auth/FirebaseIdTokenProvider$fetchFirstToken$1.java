@@ -1,0 +1,33 @@
+package com.mathsolvenow.panda.app.auth;
+
+import kotlin.Metadata;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: compiled from: FirebaseIdTokenProvider.kt */
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes6.dex */
+@Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
+@DebugMetadata(c = "com.mathsolvenow.panda.app.auth.FirebaseIdTokenProvider", f = "FirebaseIdTokenProvider.kt", i = {0, 0}, l = {90, 94}, m = "fetchFirstToken", n = {"this", "uid"}, s = {"L$0", "L$1"})
+public final class FirebaseIdTokenProvider$fetchFirstToken$1 extends ContinuationImpl {
+    Object L$0;
+    Object L$1;
+    int label;
+    /* synthetic */ Object result;
+    final /* synthetic */ FirebaseIdTokenProvider this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public FirebaseIdTokenProvider$fetchFirstToken$1(FirebaseIdTokenProvider firebaseIdTokenProvider, Continuation<? super FirebaseIdTokenProvider$fetchFirstToken$1> continuation) {
+        super(continuation);
+        this.this$0 = firebaseIdTokenProvider;
+    }
+
+    @Nullable
+    public final Object invokeSuspend(@NotNull Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return this.this$0.d(null, this);
+    }
+}

@@ -1,0 +1,516 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="126" android:versionName="3.0.6" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.solvely.photo.math.solver.calculator.ai" platformBuildVersionCode="36" platformBuildVersionName="16">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <uses-feature android:name="android.hardware.camera" android:required="true"/>
+  <meta-data android:name="ScopedStorage" android:value="true"/>
+  <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-permission android:name="com.solvely.photo.math.solver.calculator.ai.permission.JPUSH_MESSAGE"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+  <queries>
+    <package android:name="com.google.android.apps.docs"/>
+    <intent>
+      <action android:name="android.intent.action.MAIN"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+    </intent>
+    <package android:name="com.facebook.katana"/>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService"/>
+    </intent>
+    <intent>
+      <action android:name="androidx.browser.customtabs.CustomTabsService"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <category android:name="android.intent.category.BROWSABLE"/>
+      <data android:scheme="https"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <category android:name="android.intent.category.BROWSABLE"/>
+      <data android:scheme="http"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:scheme="market"/>
+    </intent>
+    <intent>
+      <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+    </intent>
+    <intent>
+      <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+    </intent>
+    <intent>
+      <action android:name="com.attribution.REFERRAL_PROVIDER"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT"/>
+      <data android:mimeType="vnd.android.cursor.dir/event"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:scheme="sms"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL"/>
+      <data android:path="tel:"/>
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+  <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+  <uses-permission android:name="com.android.vending.BILLING"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+  <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <permission android:name="com.solvely.photo.math.solver.calculator.ai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.solvely.photo.math.solver.calculator.ai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+  <uses-permission android:name="com.amazon.privacypass.ATTEST"/>
+  <permission android:name="com.solvely.photo.math.solver.calculator.ai.permission.JPUSH_MESSAGE" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <application android:theme="@7F14007C" android:label="Solvely" android:icon="@7F100069" android:name="com.mathsolvenow.panda.app.App" android:allowBackup="true" android:hardwareAccelerated="true" android:supportsRtl="true" android:extractNativeLibs="false" android:fullBackupContent="@7F160000" android:networkSecurityConfig="@7F160007" android:roundIcon="@7F10006A" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@7F160002" android:enableOnBackInvokedCallback="true">
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.welcome.onboarding.NewOnboardingActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.app.ad.NativeFullActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.welcome.VipModeContrastActivity" android:exported="false"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.welcome.SelectGuideActivity" android:exported="false"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.main.me.AboutMEActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.vip.VipBuySuccessActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.vip.VipPurchasedActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.vip.VipBuyMoreAIActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.ui.main.home.HomeHistoryChatActivity" android:exported="false" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.main.history.HistorySelectionActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F1401F4" android:name="com.mathsolvenow.panda.ui.studyset.StudySetCreationActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.studyset.StudySetActivity" android:exported="false" android:screenOrientation="1" android:configChanges="0x00000FB0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.examprep.ExamPrepActivity" android:exported="false" android:screenOrientation="1" android:configChanges="0x00000FB0" android:windowSoftInputMode="0x00000010"/>
+    <provider android:name="com.mathsolvenow.panda.ui.examprep.ExamPrepFileProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.epfiles" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F160003"/>
+    </provider>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.appweb.AppWebActivity" android:exported="false" android:screenOrientation="1" android:configChanges="0x00000FB0" android:windowSoftInputMode="0x00000010"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.GraphActivity" android:exported="false" android:screenOrientation="1" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.ChartFullscreenActivity" android:exported="false" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.TableFullscreenActivity" android:exported="false" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.media.AnimatedVideoFullscreenActivity" android:exported="false" android:configChanges="0x00000100" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.media.QuestionVideoFullscreenActivity" android:exported="false" android:configChanges="0x00000580" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.media.ImageGalleryFullscreenActivity" android:exported="false" android:configChanges="0x00000580" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.media.VisualAnnotationFullscreenActivity" android:exported="false" android:configChanges="0x00000580" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.ask.SolveAskActivity" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.welcome.HelpActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.welcome.OnBoardingActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.SolveyStreamDetailActivityV2" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.login.LoginActivity" android:exported="false" android:screenOrientation="1" android:hardwareAccelerated="true"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.login.qr.QrLoginActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.login.EmailLoginActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.login.EmailLinkLoginActivity" android:exported="true" android:launchMode="1" android:screenOrientation="1">
+      <intent-filter android:autoVerify="true">
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <data android:scheme="https" android:host="solvely-a3b82.firebaseapp.com" android:pathPrefix="/__/auth/links"/>
+        <data android:scheme="https" android:host="solvely-a3b82.firebaseapp.com" android:pathPrefix="/__/auth/action"/>
+        <data android:scheme="https" android:host="solvely-a3b82.firebaseapp.com" android:pathPrefix="/email-login"/>
+        <data android:scheme="https" android:host="solvely.page.link"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.calculator.CalculatorActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.dokit.RemoteABTestChangeActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.dokit.ABTestChangeActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.dokit.CXbidDebugActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.dokit.H5DevServerActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.dokit.StudyFoundationDebugActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.dokit.StudySetQaActivity" android:exported="false" android:screenOrientation="1"/>
+    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-5844091167132219~8434860967"/>
+    <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@7F130120"/>
+    <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@7F130121"/>
+    <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled" android:value="true"/>
+    <activity android:theme="@7F1402DE" android:name="com.mathsolvenow.panda.ui.welcome.WelcomeActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@7F1402DD" android:label="@7F130032" android:name="com.mathsolvenow.panda.ui.main.MainActivity" android:exported="true" android:launchMode="2" android:screenOrientation="1" android:windowSoftInputMode="0x00000010">
+      <intent-filter>
+        <action android:name="cn.jiguang.myaction"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="solvelyapp"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.ocr.v9.OcrActivityV9" android:exported="false" android:screenOrientation="1" android:configChanges="0x00000480"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.multiphoto.MultiPhotoActivity" android:exported="false" android:screenOrientation="1" android:configChanges="0x00000480"/>
+    <activity android:theme="@7F14007C" android:name="com.mathsolvenow.panda.ui.detail.v9.SolveyStreamDetailActivityV9" android:exported="false" android:screenOrientation="1" android:windowSoftInputMode="0x00000010" android:hardwareAccelerated="true"/>
+    <activity android:name="com.mathsolvenow.panda.ui.detail.SolveyDetailActivity" android:exported="false" android:screenOrientation="1"/>
+    <activity android:name="com.mathsolvenow.panda.ui.feedback.FeedbackActivity"/>
+    <activity android:theme="@7F140001" android:name="com.google.android.gms.ads.AdActivity" android:exported="false" android:configChanges="0x00000FB0" android:enableOnBackInvokedCallback="false"/>
+    <service android:name="com.mathsolvenow.panda.app.service.JPushService" android:enabled="true" android:exported="false" android:process=":pushcore">
+      <intent-filter>
+        <action android:name="cn.jiguang.user.service.action"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="com.mathsolvenow.panda.app.service.JPushReceiver" android:enabled="true" android:exported="false">
+      <intent-filter>
+        <action android:name="cn.jpush.android.intent.RECEIVER_MESSAGE"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.mathsolvenow.panda.app.service.FirebaseFCMService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@7F100087"/>
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING" android:value="true"/>
+    <service android:name="com.google.android.gms.metadata.ModuleDependencies" android:enabled="false" android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+      </intent-filter>
+      <meta-data android:name="photopicker_activity:0:required" android:value=""/>
+    </service>
+    <provider android:name="com.mathsolvenow.libbase.Ktx" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.KtxInstaller"/>
+    <provider android:name="com.flyjingfish.openimageglidelib.OpenImageGlideInitProvider" android:exported="false" android:multiprocess="true" android:authorities="com.solvely.photo.math.solver.calculator.ai.OpenImageGlideInitProvider" android:initOrder="100"/>
+    <activity android:theme="@7F1402D9" android:name="com.flyjingfish.openimagelib.StandardOpenImageActivity" android:exported="true" android:configChanges="0x000004A0">
+      <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+      <meta-data android:name="android.notch_support" android:value="true"/>
+      <meta-data android:name="android.max_aspect" android:value="2.200000"/>
+    </activity>
+    <activity android:theme="@7F1402D9" android:name="com.flyjingfish.openimagelib.FixAndroid12BugActivity" android:exported="false"/>
+    <service android:name="androidx.camera.core.impl.MetadataHolderService" android:enabled="false" android:exported="false">
+      <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+    </service>
+    <service android:name="com.google.firebase.components.ComponentDiscoveryService" android:exported="false" android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+      <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+    </service>
+    <activity android:theme="@7F140000" android:name="com.blankj.utilcode.util.UtilsTransActivity4MainProcess" android:exported="false" android:configChanges="0x000004A0" android:windowSoftInputMode="0x00000003"/>
+    <activity android:theme="@7F140000" android:name="com.blankj.utilcode.util.UtilsTransActivity" android:exported="false" android:multiprocess="true" android:configChanges="0x000004A0" android:windowSoftInputMode="0x00000003"/>
+    <provider android:name="com.blankj.utilcode.util.UtilsFileProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.utilcode.fileprovider" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F16000A"/>
+    </provider>
+    <service android:name="com.blankj.utilcode.util.MessengerUtils$ServerService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.solvely.photo.math.solver.calculator.ai.messenger"/>
+      </intent-filter>
+    </service>
+    <activity android:theme="@7F140503" android:name="com.facebook.FacebookActivity" android:configChanges="0x000005B0"/>
+    <activity android:name="com.facebook.CustomTabMainActivity"/>
+    <activity android:name="com.facebook.CustomTabActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="fbconnect" android:host="cct.com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:exported="false" android:excludeFromRecents="true"/>
+    <service android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:exported="true" android:visibleToInstantApps="true"/>
+    <receiver android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND" android:exported="true">
+      <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+      </intent-filter>
+      <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+    </receiver>
+    <service android:name="com.google.firebase.messaging.FirebaseMessagingService" android:exported="false" android:directBootAware="true">
+      <intent-filter android:priority="-500">
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <activity android:theme="@android:01030010" android:name="com.google.firebase.auth.internal.GenericIdpActivity" android:exported="true" android:excludeFromRecents="true" android:launchMode="2">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="genericidp" android:host="firebase.auth" android:path="/"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:01030010" android:name="com.google.firebase.auth.internal.RecaptchaActivity" android:exported="true" android:excludeFromRecents="true" android:launchMode="2">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="recaptcha" android:host="firebase.auth" android:path="/"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:01030006" android:name="io.cloudx.sdk.internal.renderer.StaticAdActivity"/>
+    <provider android:name="com.applovin.sdk.AppLovinInitProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.applovininitprovider" android:initOrder="101"/>
+    <activity android:theme="@android:01030007" android:name="com.applovin.adview.AppLovinFullscreenActivity" android:exported="false" android:launchMode="1" android:screenOrientation="3" android:configChanges="0x40000FB4" android:hardwareAccelerated="true"/>
+    <activity android:theme="@android:01030006" android:name="com.applovin.adview.AppLovinFullscreenImmersiveActivity" android:exported="false" android:launchMode="1" android:configChanges="0x40000FB4" android:hardwareAccelerated="true"/>
+    <activity android:name="com.applovin.sdk.AppLovinWebViewActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerDetailActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EF" android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EA" android:name="com.applovin.creative.MaxCreativeDebuggerActivity" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F1404EA" android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity" android:configChanges="0x40000FB4"/>
+    <service android:name="com.applovin.impl.adview.activity.FullscreenAdService" android:exported="false" android:stopWithTask="false"/>
+    <activity android:theme="@android:01030006" android:name="com.inmobi.ads.rendering.InMobiAdActivity" android:configChanges="0x40000FB4" android:hardwareAccelerated="true"/>
+    <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.1.0"/>
+    <activity android:theme="@android:01030010" android:name="com.android.billingclient.api.ProxyBillingActivity" android:exported="false" android:configChanges="0x000005B0"/>
+    <activity android:theme="@android:01030010" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:exported="false" android:configChanges="0x000005B0"/>
+    <activity android:theme="@android:01030007" android:name="com.unity3d.services.ads.adunit.AdUnitActivity" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false"/>
+    <activity android:theme="@android:01030011" android:name="com.unity3d.services.ads.adunit.AdUnitTransparentActivity" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false"/>
+    <activity android:theme="@android:01030011" android:name="com.unity3d.services.ads.adunit.AdUnitTransparentSoftwareActivity" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="false" android:enableOnBackInvokedCallback="false"/>
+    <activity android:theme="@android:01030007" android:name="com.unity3d.services.ads.adunit.AdUnitSoftwareActivity" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="false" android:enableOnBackInvokedCallback="false"/>
+    <activity android:theme="@android:01030007" android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false"/>
+    <provider android:name="androidx.startup.InitializationProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.androidx-startup">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+    </provider>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:exported="false"/>
+    <receiver android:name="com.google.android.gms.measurement.AppMeasurementReceiver" android:enabled="true" android:exported="false"/>
+    <service android:name="com.google.android.gms.measurement.AppMeasurementService" android:enabled="true" android:exported="false"/>
+    <service android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="true" android:exported="false"/>
+    <property android:name="android.adservices.AD_SERVICES_CONFIG" android:resource="@7F160004"/>
+    <service android:name="com.google.firebase.sessions.SessionLifecycleService" android:enabled="true" android:exported="false"/>
+    <provider android:name="com.google.firebase.provider.FirebaseInitProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.firebaseinitprovider" android:initOrder="100" android:directBootAware="true"/>
+    <provider android:name="com.google.android.gms.ads.MobileAdsInitProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.mobileadsinitprovider" android:initOrder="100"/>
+    <service android:name="com.google.android.gms.ads.AdService" android:enabled="true" android:exported="false"/>
+    <activity android:name="com.google.android.gms.ads.OutOfContextTestingActivity" android:exported="false" android:configChanges="0x00000FB0"/>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.ads.NotificationHandlerActivity" android:exported="false" android:taskAffinity="" android:excludeFromRecents="true" android:launchMode="2"/>
+    <meta-data android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION" android:value="true"/>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService" android:enabled="@7F050003" android:exported="false" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="@7F050005" android:exported="true" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService" android:enabled="@7F050004" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" android:enabled="true" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY"/>
+        <action android:name="android.intent.action.BATTERY_LOW"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+        <action android:name="android.intent.action.TIME_SET"/>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" android:enabled="@7F050003" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService" android:exported="false" android:directBootAware="true"/>
+    <provider android:name="com.facebook.internal.FacebookInitProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.FacebookInitProvider"/>
+    <receiver android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.bytedance.sdk.pangle.version" android:value="7.8.5.9"/>
+    <activity android:name="com.bytedance.sdk.openadsdk.activity.TTCeilingLandingPageActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F14051A" android:name="com.bytedance.sdk.openadsdk.activity.TTLandingPageActivity" android:launchMode="0" android:screenOrientation="1" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F14051A" android:name="com.bytedance.sdk.openadsdk.activity.TTPlayableLandingPageActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F14051A" android:name="com.bytedance.sdk.openadsdk.activity.TTVideoLandingPageLink2Activity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@android:01030010" android:name="com.bytedance.sdk.openadsdk.activity.TTDelegateActivity" android:launchMode="0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F14051C" android:name="com.bytedance.sdk.openadsdk.activity.TTWebsiteActivity" android:launchMode="0" android:screenOrientation="1">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <service android:name="com.bytedance.sdk.openadsdk.multipro.aidl.BinderPoolService"/>
+    <activity android:theme="@7F140512" android:name="com.bytedance.sdk.openadsdk.activity.TTAppOpenAdActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140513" android:name="com.bytedance.sdk.openadsdk.activity.TTAppOpenAdTransActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140519" android:name="com.bytedance.sdk.openadsdk.activity.TTRewardVideoActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140519" android:name="com.bytedance.sdk.openadsdk.activity.TTRewardExpressVideoActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140519" android:name="com.bytedance.sdk.openadsdk.activity.TTFullScreenVideoActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140519" android:name="com.bytedance.sdk.openadsdk.activity.TTFullScreenExpressVideoActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <activity android:theme="@7F140519" android:name="com.bytedance.sdk.openadsdk.activity.TTAdActivity" android:launchMode="0" android:configChanges="0x000004A0">
+      <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+    </activity>
+    <uses-library android:name="androidx.window.extensions" android:required="false"/>
+    <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+    <uses-library android:name="android.ext.adservices" android:required="false"/>
+    <activity android:theme="@android:01030010" android:name="com.facebook.ads.AudienceNetworkActivity" android:exported="false" android:configChanges="0x00000DA0"/>
+    <provider android:name="com.facebook.ads.AudienceNetworkContentProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.AudienceNetworkContentProvider"/>
+    <meta-data android:name="com.google.android.gms.version" android:value="@7F0B000C"/>
+    <activity android:theme="@android:01030007" android:name="com.vungle.ads.internal.ui.VungleActivity" android:launchMode="1" android:configChanges="0x00000FA0" android:hardwareAccelerated="true"/>
+    <provider android:name="com.vungle.ads.VungleProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.vungle-provider" android:initOrder="102"/>
+    <uses-library android:name="com.amazon.privacypass" android:required="false"/>
+    <activity android:theme="@7F140142" android:name="cn.jpush.android.ui.PopWinActivity" android:exported="true">
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <action android:name="cn.jpush.android.ui.PopWinActivity"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:01030006" android:name="cn.jpush.android.ui.PushActivity" android:exported="true" android:configChanges="0x000000A0">
+      <intent-filter>
+        <action android:name="cn.jpush.android.ui.PushActivity"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </activity>
+    <service android:name="cn.jpush.android.service.PushService" android:enabled="true" android:exported="false" android:process=":pushcore">
+      <intent-filter>
+        <action android:name="cn.jpush.android.intent.REGISTER"/>
+        <action android:name="cn.jpush.android.intent.REPORT"/>
+        <action android:name="cn.jpush.android.intent.PushService"/>
+        <action android:name="cn.jpush.android.intent.PUSH_TIME"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="cn.jpush.android.service.PushReceiver" android:enabled="true" android:exported="false">
+      <intent-filter android:priority="1000">
+        <action android:name="cn.jpush.android.intent.NOTIFICATION_RECEIVED_PROXY"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="cn.jpush.android.service.AlarmReceiver" android:exported="false"/>
+    <receiver android:name="cn.jpush.android.service.SchedulerReceiver" android:exported="false"/>
+    <provider android:name="cn.jpush.android.service.DataProvider" android:exported="false" android:process=":pushcore" android:authorities="com.solvely.photo.math.solver.calculator.ai.DataProvider"/>
+    <activity android:theme="@7F140143" android:name="cn.jpush.android.service.JNotifyActivity" android:exported="true" android:taskAffinity="">
+      <intent-filter>
+        <action android:name="cn.jpush.android.intent.JNotifyActivity"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@7F140143" android:name="cn.android.service.JTransitActivity" android:exported="true" android:taskAffinity="">
+      <intent-filter>
+        <action android:name="cn.android.service.JTransitActivity"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+      </intent-filter>
+    </activity>
+    <receiver android:name="cn.jpush.android.asus.AsusPushMessageReceiver"/>
+    <meta-data android:name="JPUSH_CHANNEL" android:value="developer-default"/>
+    <meta-data android:name="JPUSH_APPKEY" android:value="3ff744b2cff8de17f93ebebc"/>
+    <provider android:name="cn.jpush.android.service.InitProvider" android:readPermission="com.solvely.photo.math.solver.calculator.ai.permission.JPUSH_MESSAGE" android:writePermission="com.solvely.photo.math.solver.calculator.ai.permission.JPUSH_MESSAGE" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.jiguang.InitProvider"/>
+    <service android:name="cn.jpush.android.service.PluginFCMMessagingService" android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+      </intent-filter>
+    </service>
+    <provider android:name="com.squareup.picasso.PicassoProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.com.squareup.picasso"/>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+    </service>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false"/>
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" android:exported="false"/>
+    <provider android:name="com.microsoft.cognitiveservices.speech.util.InternalContentProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.MicrosoftCognitiveServicesSpeech.InternalContentProvider"/>
+    <meta-data android:name="JCORE_VT" android:value="g506002"/>
+    <meta-data android:name="JCORE_MD5" android:value="1:50600:ebf15037:330:g:"/>
+    <provider android:name="com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider" android:exported="false" android:authorities="com.solvely.photo.math.solver.calculator.ai.mbcomponentlifcycleprovider"/>
+    <activity android:theme="@android:01030010" android:name="com.mbridge.msdk.config.activity.MBRewardVideoActivity" android:exported="false" android:configChanges="0x40000FB4"/>
+    <activity android:theme="@7F14050D" android:name="com.mbridge.msdk.activity.MBCommonActivity" android:exported="false" android:configChanges="0x00000090"/>
+    <activity android:name="com.mbridge.msdk.out.LoadingActivity"/>
+    <activity android:theme="@android:01030010" android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity" android:configChanges="0x000004A0"/>
+    <receiver android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@7F1402DA" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:exported="false" android:stateNotNeeded="true"/>
+    <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+    <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+    <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+    <meta-data android:name="com.android.vending.splits" android:resource="@7F16000B"/>
+    <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+  </application>
+</manifest>

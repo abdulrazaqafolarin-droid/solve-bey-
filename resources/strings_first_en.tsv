@@ -1,0 +1,1167 @@
+Cancel	Abbrechen
+CronetProviderClassName	com.google.android.gms.net.PlayServicesCronetProvider
+abc_action_bar_home_description	Fara heim
+abc_action_bar_up_description	Desplazarse hacia arriba
+abc_action_menu_overflow_description	Altre opzioni
+abc_action_mode_done	Atlikta
+abc_activity_chooser_view_see_all	Alle anzeigen
+abc_activitychooserview_choose_application	Aukeratu aplikazio bat
+abc_capital_off	AF
+abc_capital_on	AAN
+abc_menu_alt_shortcut_label	ALT +
+abc_menu_ctrl_shortcut_label	CTRL +
+abc_menu_delete_shortcut_label	CANC
+abc_menu_enter_shortcut_label	Eingabetaste
+abc_menu_function_shortcut_label	FUNZIONE +
+abc_menu_meta_shortcut_label	META +
+abc_menu_shift_shortcut_label	MAIUSC +
+abc_menu_space_shortcut_label	Espacio
+abc_menu_sym_shortcut_label	SYM +
+abc_prepend_shortcut_label	Imenyu+
+abc_search_hint	Telusuri...
+abc_searchview_description_clear	Borra a consulta
+abc_searchview_description_query	Arama sorgusu
+abc_searchview_description_search	Ara
+abc_searchview_description_submit	Anfrage senden
+abc_searchview_description_voice	Ahozko bilaketa
+abc_shareactionprovider_share_with	Bagikan dengan
+abc_shareactionprovider_share_with_application	%s orqali ulashish
+abc_toolbar_collapse_description	Ahendamine
+about_text_bottom	Lavoriamo insieme per aiutare gli studenti a imparare meglio con Solvely!
+about_us	About us
+about_us_terms	About us & Terms
+about_us_title_des	Solvely is tailor-made for K12 students and is dedicated to solving problems in science subjects. With the leading ChatGPT algorithm as its core, Solvely is able to answer a wide range of complex questions quickly and accurately, making learning easier and more enjoyable.
+ad_free	Ad-free,
+add_more	Add more
+ads_free	Ads Free
+aitutor	AI Tutor
+alread_used_discount	You've already used your discount
+alread_used_try	You've already used your free trial
+analyzing	Analisando...
+analyzing_question_concepts	Analisando conceitos...
+androidx_startup	androidx.startup
+annotation_banner_desc	Lihat kata kunci di gambar & langkah
+annotation_banner_title	Annotazioni visive pronte
+annotation_failure	Error al generar
+annotation_initial	Annotation Visuelle
+annotation_loading	Cargando
+annotation_null	Keine Anmerkung hier. Versuchen Sie eine andere Frage.
+annotation_success	Anmerkung anzeigen
+answer	Answer
+app_name	Solvely
+app_web_title_writing	AI Writing
+appbar_scrolling_view_behavior	com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior
+appearance	Apariencia
+appearance_automatic	Automatic
+appearance_dark	Dark
+appearance_light	Chiaro
+appearance_title_set	Darstellung festlegen
+applovin_agree_message	Cliquez sur "Continuer" afin d'utiliser notre application.
+applovin_continue_button_text	Continuar
+applovin_creative_debugger_disabled_text	Enable the Creative Debugger SDK settings in order to view recent ads.
+applovin_creative_debugger_no_ads_text	No recently displayed ads found.
+applovin_list_item_image_description	Displays more info about the list item.
+applovin_pp_and_tos_title	To use %s you must agree to our Terms & Conditions and affirm you have reviewed our Privacy Policy
+applovin_pp_title	To use %s you must affirm that you have reviewed and acknowledged our Privacy Policy.
+applovin_privacy_policy_text	Privacy Policy
+applovin_terms_of_service_text	AGB
+applovin_terms_of_use_text	AGB
+are_you_sure_you_want_to_log_out	Are you sure you want to log out?
+as_an_advaced	Advanced natural language processing technology can deeply understand the questions posed by students. Compared with traditional search applications, Solvely's comprehensive solution powered by multiple LLMs is more intelligent and interactive, enabling students to solve problems in a more targeted and effective way.
+ask_follow_up	Ask follow-up...
+auto_solve_all_questions	Auto-solve all questions on this page
+automatic	Automatic
+benefits	Avantages
+better_ai_models_higher_accuracy	Better AI models, higher accuracy
+blurry_image	Blurry Image
+bonus_unlocked	Bonus Unlocked
+bottom_sheet_behavior	com.google.android.material.bottomsheet.BottomSheetBehavior
+bottomsheet_action_collapse	Alumise lehe ahendamine
+bottomsheet_action_expand	Alumise lehe laiendamine
+bottomsheet_action_expand_halfway	Desplega fins a la meitat
+bottomsheet_drag_handle_clicked	Aikoni ya buruta imeguswa mara mbili
+bottomsheet_drag_handle_content_description	Aikoni ya buruta
+brvah_load_complete	Click to load more
+brvah_load_end	No more data
+brvah_load_failed	Load failed, click retry
+brvah_loading	Loading...
+calculate_btn_basic	Base
+calculate_btn_functions	Fonctions
+calculator	Calcolatrice
+call_notification_answer_action	Annehmen
+call_notification_answer_video_action	Bideoa
+call_notification_decline_action	Ablehnen
+call_notification_hang_up_action	Amaitu deia
+call_notification_incoming_text	Apel primit
+call_notification_ongoing_text	Actief gesprek
+call_notification_screening_text	Applicazione filtro a chiamata in arrivo
+camera_permission_is_needed_to_scan_questions	Camera permission is needed to scan questions
+campaign.appName	getAppName
+campaign.iconUrl	getIconUrl
+campaign.imageUrl	getImageUrl
+can_you_tell_us_what	Bisakah Anda memberi tahu apa yang salah?
+cancel	Abbrechen
+cancel_anytime	Annulez quand vous voulez
+cancel_in_subscription_of_google_play	Annuler dans les abonnements Google Play
+cancel_subscription	Cancel Subscription
+cancel_subscription_message	After unsubscribing, you will no longer be able to continue solving problems
+change_language	Alterar idioma
+character_counter_content_description	%1$d av %2$d tecken har angetts
+character_counter_overflowed_content_description	Character limit exceeded %1$d of %2$d
+character_counter_pattern	%1$d/%2$d
+chat	Chat
+check_answer	Check Answer
+choose_your_identity	Choisis ton profil
+claim_my_offer	Claim my offer
+claude	Claude
+claude_max	Claude Opus 5
+clear_text_end_icon_content_description	Borra texto
+click_the_right_feedback	Clicca il pulsante di feedback corretto per dirci come possiamo migliorare.
+coin_mode_gpt3	Coin Mode (GPT-3.5)
+collect	Colete
+com.google.firebase.crashlytics.mapping_file_id	76e3989bc3d04fe49dd655eee6a58896
+com_facebook_device_auth_instructions	Besoek <b>facebook.com/device</b> en voer die kode in wat hierbo gewys word.
+com_facebook_image_download_unknown_error	Det oppstod en uvented feil under nedlasting av et bilde.
+com_facebook_internet_permission_error_message	Ang pag-log in sa WebView ay nangangailangan ng pahintulot sa INTERNET
+com_facebook_internet_permission_error_title	AndroidManifest Error
+com_facebook_like_button_liked	Apreciat
+com_facebook_like_button_not_liked	Curtir
+com_facebook_loading	Laddar ...
+com_facebook_loginview_cancel_action	Abbrechen
+com_facebook_loginview_log_in_button	Aanmelden
+com_facebook_loginview_log_in_button_continue	Continua con Facebook
+com_facebook_loginview_log_in_button_long	Aanmelden met Facebook
+com_facebook_loginview_log_out_action	Abmelden
+com_facebook_loginview_log_out_button	Abmelden
+com_facebook_loginview_logged_in_as	Aangemeld als: %1$s
+com_facebook_loginview_logged_in_using_facebook	Aangemeld met Facebook
+com_facebook_send_button_text	Enviar
+com_facebook_share_button_text	Bagikan
+com_facebook_smart_device_instructions	Als je je account wilt koppelen, open je de Facebook-app op je mobiele apparaat en controleer je je meldingen.
+com_facebook_smart_device_instructions_or	- ATAU -
+com_facebook_smart_login_confirmation_cancel	Ben jij dit niet?
+com_facebook_smart_login_confirmation_continue_as	%1$s olarak devam et
+com_facebook_smart_login_confirmation_title	Aanmelding bevestigen
+com_facebook_tooltip_default	Anda berada dalam kawalan - pilih maklumat yang anda mahu berkongsi dengan aplikasi.
+combine_the_constants	Combina las constantes: 6 - 2 = 4
+combine_the_x_terms	Combine os termos com x: -4x + x = -3x
+common_copy_caculator	Calcolatrice
+common_copy_email	E-Mail
+common_copy_error	Erreur
+common_google_play_services_enable_button	Aanzetten
+common_google_play_services_enable_text	%1$s aplikazioak ez du funtzionatuko Google Play Services gaitzen ez baduzu.
+common_google_play_services_enable_title	Activa Serveis de Google Play
+common_google_play_services_install_button	Asenna
+common_google_play_services_install_text	%1$s ei toimi ilman Google Play Palveluita, jotka puuttuvat laitteeltasi.
+common_google_play_services_install_title	Asenna Google Play Palvelut
+common_google_play_services_notification_channel_name	Availability ng serbisyo ng Google Play
+common_google_play_services_notification_ticker	Eroare a serviciilor Google Play
+common_google_play_services_unknown_issue	%1$s aplikazioak arazoak ditu Google Play Services-ekin. Saiatu berriro.
+common_google_play_services_unsupported_text	%1$s aplikazioa ezin da erabili Google Play Services gabe, baina zure gailua ez da harekin bateragarria.
+common_google_play_services_update_button	Actualitza
+common_google_play_services_update_text	%1$s ez da exekutatuko Google Play Services eguneratzen ez baduzu.
+common_google_play_services_update_title	Actualitza Serveis de Google Play
+common_google_play_services_updating_text	%1$s ez da exekutatuko Google Play Services gabe; zerbitzu hori eguneratzen ari da.
+common_google_play_services_wear_update_text	Er is een nieuwe versie van Google Play-services vereist. De update wordt binnenkort automatisch uitgevoerd.
+common_open_on_phone	Abrir no smartphone
+common_signin_button_text	Acceder
+common_signin_button_text_long	Acceder con Google
+consolidation_of_learning	Consolidation of learning:
+continue_solving	Continue Solving
+continue_text	Continua
+copy	Afrita
+copy_text	Copiado!
+copy_toast_msg	Arbelean kopiatu da esteka
+core_problems	Core Problems Solvely Aims to Solve
+crop_only_1_question	Corte apenas uma pergunta no enquadramento
+current_language	Aktuelle Sprache
+deep_insightful_cross_domain	Deep, insightful, cross-domain
+default_web_client_id	824859577044-ha87ou6aokuk5sg5qnel34m8uvef8bpj.apps.googleusercontent.com
+defaults	default
+denominator_mo	Mon.
+disconnected	Connessione interrotta
+don_t_want_to_wait	Ayaw maghintay?
+download_start_toast	Baixando...
+dyAction.getClick	click
+dyAction.getLogicClick	click|alecfc
+dyAction.getLongClick	longclick
+dyAction.getMove	move
+dyAction.getWobble	wobble
+dyEffect.getCountDown	countdown
+dyEffect.getVisible	visible
+dyEffect.getVisibleParam	visible|parent
+dyEffect.getWobble	wobble
+dyStrategy.feedback	feedback
+dyStrategy.getActivity	activity
+dyStrategy.getClose	close
+dyStrategy.getDeeplink	deeplink
+dyStrategy.getDownload	download
+dyStrategy.notice	notice
+dyStrategy.permissionInfo	permissionInfo
+dyStrategy.privateAddress	privateAddress
+each_scan_gpt3	Bawat Scan (GPT-3.5)=10
+edit	Bearbeiten
+educator	Docente
+efficient_and_intelligent	Efficient and intelligent problem solving:
+eloquent_thoughtful_linguist	Eloquent, thoughtful, linguist
+enable_now	Abilita ora
+enjoy_solvely	Aimez-vous Solvely?
+enter_text	Digite o texto
+ep_history_empty	Ancora nessuna domanda nella cronologia delle soluzioni.
+ep_history_limit	Anda dapat memilih hingga pertanyaan %1$d.
+ep_history_select	Pilih
+ep_history_select_all	Pilih semua
+ep_history_select_title	Elegir Preguntas
+ep_history_use_cta	Gamitin sa Paghahanda sa Pagsusulit
+ep_home_admissions	Acceso universitario
+ep_home_all	All subjects
+ep_home_all_plans	Ang aking paghahanda sa pagsusulit
+ep_home_ap	AP courses
+ep_home_arts	Artes
+ep_home_business	Bisnis
+ep_home_close	Cerrar
+ep_home_courses	Corsi preparatori
+ep_home_courses_subtitle	Diagnostik gratis, simulasi ujian lengkap, dan latihan terarah
+ep_home_create	+ Buat
+ep_home_create_plan	Buat rencana ujianmu
+ep_home_delete	Delete
+ep_home_delete_message	Permanente nitong tatanggalin ang Planong Pag-aaral na ito. Ang pagkilos na ito ay hindi maaaring i-undo.
+ep_home_delete_title	Cancellare Piano di Studi?
+ep_home_engineering	Engenharia
+ep_home_generating	Erstellen
+ep_home_language	Bahasa
+ep_home_math	Matematica
+ep_home_my_prep	I miei piani
+ep_home_no_courses	Keine Kurse gefunden
+ep_home_not_started	Belum dimulai
+ep_home_other	Abitur & other exams
+ep_home_progress	%1$d%% completado
+ep_home_questions	%1$s Fragen
+ep_home_science	Agham
+ep_home_see_all	Alle
+ep_home_social	Araling panlipunan
+ep_home_videos	%1$s Videos
+ep_leave_confirmation	Lasciare la preparazione all'esame? Le modifiche non salvate potrebbero andare perse.
+error_a11y_label	Error: invalid
+error_icon_content_description	Chyba
+exclusive_interpretation	Eksklusibong interpretasyon:
+exit_label	Beenden
+exit_multi_photo_message	Hai foto non salvate. Sei sicuro di voler uscire?
+exit_multi_photo_title	Apakah kamu yakin?
+exo_download_completed	Aflaai is voltooi
+exo_download_description	Aflaai
+exo_download_downloading	Allalaadimine
+exo_download_failed	Download failed
+exo_download_notification_channel_name	Aflaaie
+exo_download_paused	Aflaaie is onderbreek
+exo_download_paused_for_network	Aflaaie wag tans vir netwerk
+exo_download_paused_for_wifi	Aflaaie wag tans vir wi-fi
+exo_download_removing	Allalaadimiste eemaldamine
+expand_button_title	Advanced
+expires_on	Expires on
+explain_step	Etapa explicada
+explanation	Explanation
+exposed_dropdown_menu_content_description	Bonisa imenyu yokudonsela phansi
+extra_time_for_higher_accuracy	Dagdag na oras para sa mas mataas na katumpakan
+fab_transformation_scrim_behavior	com.google.android.material.transformation.FabTransformationScrimBehavior
+fab_transformation_sheet_behavior	com.google.android.material.transformation.FabTransformationSheetBehavior
+facebook_app_id	694699092346496
+facebook_client_token	042543181e3b9c83afe45576565bcdda
+fallback_menu_item_copy_link	Afrita tengil
+fallback_menu_item_open_in_browser	Abrir en el navegador
+fallback_menu_item_share_link	Bagikan link
+false_text	Falsch
+faq	Domande frequenti
+fast	Fast
+fast_accurate_visual_master	Fast, accurate, visual master
+fast_answer	Fast Answer
+fcm_fallback_notification_channel_label	Miscellaneous
+features	Features
+feedback	Comentarios
+final_answer	Endergebnis
+final_answer_help	Final Answer: 4 - 3x
+finding_the_best_explanations_for_you	Alla ricerca delle spiegazioni migliori per te...
+fit_only_one	Apenas uma pergunta completa, depois tire a foto.
+flashlight	Fener
+follow_up	Approfondimento
+for_better_result	For better result, please use Gem Mode which is powered by GPT-4
+free	Free
+free_trial	Essai Gratuit
+free_users	Free users can watch an ad for the solution
+full_time_student	Estudante
+gcm_defaultSenderId	824859577044
+gemini	Gemini
+gemini_pro	Gemini 3.7 Flash
+get_coins	Coins holen!
+get_more_coins_by_wat	Dapatkan lebih banyak koin dengan menonton iklan dan selesaikan lebih banyak soal kapan saja secara gratis!
+get_started	Comece agora
+go_ad_free	Go Ad-Free
+google_api_key	AIzaSyBI989fXsFf2OIP-zuz7yFvMk34QHYQAp0
+google_app_id	1:824859577044:android:7363068a6c0b284f1d8941
+google_crash_reporting_api_key	AIzaSyBI989fXsFf2OIP-zuz7yFvMk34QHYQAp0
+google_storage_bucket	solvely-a3b82.appspot.com
+gpt_5	GPT-5
+gpt_5_pro	GPT-6.2 Sol
+graph	Diagramm
+graph_is_loading	Caricamento del grafico...
+guide_students	Ajudar os estudantes a descobrir o estilo de aprendizado mais adequado, por meio de programas personalizados que aumentem o desempenho e o interesse.
+here_your_10_coins_bonus	%1$d jeton bonusunuz burada!
+hi_im_solvi	Hai %1$s, saya Solvi. Hari yang bagus untuk memecahkan masalah! Saya sudah mengerjakannya. Mari kita lakukan bersama
+hide_bottom_view_on_scroll_behavior	com.google.android.material.behavior.HideBottomViewOnScrollBehavior
+high_school	Bachillerato
+history	Cronologia
+how_does_solvely_plus	Bagaimana cara kerja langganan Solvely Plus?
+how_should_i_solve	Bagaimana cara menyelesaikannya?
+how_to_understand_the_least	D: Come capire il minimo comune multiplo e il massimo comun divisore?
+how_to_use	Cara menggunakan
+how_would_you_like_us	Bagaimana Anda ingin kami menjawab ulang pertanyaan Anda?
+i_have_already_subscribed	I have already subscribed. Why isn't my subscription showing?
+icon_content_description	Aikoni ya Kidirisha
+impl_request_loading	request network
+improve_the_learning	Pagbutihin ang learning efficiency sa pamamagitan ng pagtipid ng oras sa paghahanap ng sagot, upang mas makapagpokus sa paglinang ng personal na kasanayan.
+incomplete_answer	Eksik cevap
+incomplete_question	Domanda incompleta
+insufficient_coins	Insufficient Coins
+item_view_role_description	Cilne
+jg_channel_name_p_default	NORMAL
+jg_channel_name_p_high	HIGH
+jg_channel_name_p_low	LOW
+jg_channel_name_p_min	LOW
+keep_plan	Keep Plan
+keep_shooting	Continua a scattare
+lacks_detail	Falta de detalhes
+language	Bahasa
+learn_anything	Alles lernen 
+learn_more	Alamin pa
+leave_your_review_to_help_us_make_it_better	Hinterlasse eine Bewertung, damit wir besser werden
+less	Daha az
+lib_name	Alerter
+library_roundedimageview_author	Vince Mi
+library_roundedimageview_authorWebsite	https://github.com/vinc3m1
+library_roundedimageview_isOpenSource	true
+library_roundedimageview_libraryDescription	A fast ImageView (and Drawable) that supports rounded corners (and ovals or circles) based on the original example from Romain Guy.
+library_roundedimageview_libraryName	RoundedImageView
+library_roundedimageview_libraryVersion	1.3.0
+library_roundedimageview_libraryWebsite	https://github.com/vinc3m1/RoundedImageView
+library_roundedimageview_licenseId	apache_2_0
+library_roundedimageview_repositoryLink	https://github.com/vinc3m1/RoundedImageView.git
+log_out	Abmelden
+login_can_help	Eu posso te ajudar com
+login_copy_allsubject	ALL subjects
+login_copy_terms1	Dengan mendaftar atau masuk, Anda menyatakan memahami dan menyetujui
+login_copy_terms2	Conditions d'Utilisation
+login_copy_terms3	and
+login_copy_terms4	Informativa sulla privacy
+login_email_copy_error1	*Format d'e-mail invalide
+login_email_copy_error2	*Password should only contain letters and 0-9
+login_email_copy_error3	* Senha deve ter entre 6 e 32 caracteres
+login_email_copy_orloginwith	Atau masuk dengan
+login_email_copy_password	Kata sandi
+login_email_copy_tittle	Accedi con Email
+login_email_link_desc	Enter your email and we will send you a verification link to sign in.
+login_email_link_invalid	Ang verification link na ito ay hindi wasto o expired na.
+login_email_link_missing_email	Mangyaring humiling ng bagong verification email sa device na ito.
+login_email_link_send	Invia email di verifica
+login_email_link_sent	Email di verifica inviata.
+login_email_link_sent_desc	Email di verifica inviata. Apri la tua email su questo dispositivo per completare l'accesso.
+login_email_link_title	Accesso con verifica e-mail
+login_email_toast_incorrpassword	Falsches Passwort
+login_email_toast_invalid_email	Invalid email address.
+login_email_toast_network_error	Network error. Please check your connection.
+login_email_toast_too_many_requests	Too many attempts. Please try again later.
+login_email_toast_user_disabled	This account has been disabled.
+login_email_toast_user_not_found	No account found for this email.
+login_email_toast_weak_password	Password is too weak.
+login_method_email_link	Continua con verifica e-mail
+login_method_email_password	Continua con Email
+login_method_facebook	Continua con Facebook
+login_method_google	Continua con Google
+login_method_qr	Accedi con il codice QR
+login_toast_loginfailed	Accesso non riuscito.
+logout	Abmelden
+lowest_price	Lowest Price
+m3_sys_motion_easing_emphasized	path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)
+m3_sys_motion_easing_emphasized_path_data	M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1
+m3_sys_motion_easing_legacy_accelerate	cubic-bezier(0.4, 0.0, 1.0, 1.0)
+m3_sys_motion_easing_legacy_decelerate	cubic-bezier(0.0, 0.0, 0.2, 1.0)
+m3_sys_motion_easing_linear	cubic-bezier(0.0, 0.0, 1.0, 1.0)
+m3_sys_motion_easing_standard	cubic-bezier(0.2, 0.0, 0.0, 1.0)
+make_sure_the_full_question	Assicurati che la domanda sia completa!
+make_sure_the_whole	Achte darauf, dass die gesamte Frage enthalten ist!
+manage_subscription	Manage
+master_every_subject	Domina cadanasignatura
+master_every_subject_with	Domina cada asignaturancon Solvely.ai
+material_clock_display_divider	:
+material_clock_toggle_content_description	Chagua AM au PM
+material_hour_24h_suffix	%1$s (na) oras
+material_hour_selection	Ange timme
+material_hour_suffix	%1$s
+material_minute_selection	Angi minutter
+material_minute_suffix	%1$s (na) minuto
+material_motion_easing_accelerated	cubic-bezier(0.4, 0.0, 1.0, 1.0)
+material_motion_easing_decelerated	cubic-bezier(0.0, 0.0, 0.2, 1.0)
+material_motion_easing_emphasized	path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)
+material_motion_easing_linear	cubic-bezier(0.0, 0.0, 1.0, 1.0)
+material_motion_easing_standard	cubic-bezier(0.4, 0.0, 0.2, 1.0)
+material_slider_range_end	Range end
+material_slider_range_start	Range start
+material_slider_value	Value
+material_timepicker_am	A.M.
+material_timepicker_clock_mode_description	Aldatu erloju modura ordua zehazteko.
+material_timepicker_hour	Godzina
+material_timepicker_minute	Dakika
+material_timepicker_pm	CH
+material_timepicker_select_time	Aja valimine
+material_timepicker_text_input_mode_description	Badilisha iwe katika hali ya maandishi wakati wa kuweka muda.
+max_2_regenerations_per_question	Maksimal 2 regenerasi per pertanyaan
+mbridge_cm_feedback_btn_text	feedback
+mbridge_cm_feedback_dialog_close_close	Close
+mbridge_cm_feedback_dialog_close_submit	Submit
+mbridge_cm_feedback_dialog_content_fraud	Fraud
+mbridge_cm_feedback_dialog_content_misleading	Misleading
+mbridge_cm_feedback_dialog_content_not_play	Not playing
+mbridge_cm_feedback_dialog_content_other	Other issues
+mbridge_cm_feedback_dialog_content_por_violence	Pornography & Violence
+mbridge_cm_feedback_dialog_content_sound_problems	Sound problems
+mbridge_cm_feedback_dialog_privacy_des	Mintegral Privacy Policy
+mbridge_cm_feedback_dialog_submit_notice	Thanks for your feedback
+mbridge_cm_feedback_dialog_title	Report Ads
+mbridge_reward_appdesc	app desc
+mbridge_reward_apptitle	app title
+mbridge_reward_clickable_cta_btntext	Play Game
+mbridge_reward_dialog_close	Close it
+mbridge_reward_dialog_content	You will not be rewarded after closing the window
+mbridge_reward_dialog_continue	Continue
+mbridge_reward_dialog_title	Confirm to close?
+mbridge_reward_endcard_ad	AD
+mbridge_reward_endcard_vast_notice	Do you want to learn more?
+mbridge_reward_heat_count_unit	w
+mbridge_reward_install	Install Now
+mbridge_reward_video_view_reward_time_complete	you have been rewarded
+mbridge_reward_video_view_reward_time_left	s left to be rewarded
+mbridge_reward_video_view_reward_time_left_skip_time	s left to skip
+mbridge_reward_viewed_text_str	Gesehener Inhalt
+mbridge_splash_count_time_can_skip	SKIP
+mbridge_splash_count_time_can_skip_not	Auto close after
+mbridge_splash_count_time_can_skip_s	s
+me	Ako
+me_login	Accedi
+me_module_more	Altro
+meet_solvi	Conoce a Solvi, tu genio del estudio que explica las respuestas de forma sencilla.
+membership_becomes_active	Keanggotaan Anda aktif sejak tanggal berlangganan. Selama periode langganan, Anda menikmati pengalaman tanpa iklan di Solvely. Setelah keanggotaan berakhir, Anda perlu menonton iklan untuk terus menggunakan layanan.
+menu_gallery	Galeri
+menu_home	Accueil
+menu_slideshow	Diaporama
+messenger_send_button_text	Send
+middle_school	Ensino fundamental II
+missing_graph	Diagramm fehlt
+mode_desc_2	Controllo incrociato per la massima precisione
+mode_name_2	Multi-Model
+month	Bulan
+months	Bulan
+more_detailed	Detaillierter
+msg.alert_cleared	Alert Cleared
+msg.no_alert_showing	No Alert Showing
+mtrl_badge_numberless_content_description	Arifa mpya
+mtrl_checkbox_button_icon_path_checked	M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z
+mtrl_checkbox_button_icon_path_group_name	icon
+mtrl_checkbox_button_icon_path_indeterminate	M13.4,15 11,15 11,17 13.4,17 21,17 21,15z
+mtrl_checkbox_button_icon_path_name	icon path
+mtrl_checkbox_button_path_checked	M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z
+mtrl_checkbox_button_path_group_name	button
+mtrl_checkbox_button_path_name	button path
+mtrl_checkbox_button_path_unchecked	M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z
+mtrl_checkbox_state_description_checked	Checked
+mtrl_checkbox_state_description_indeterminate	Partially checked
+mtrl_checkbox_state_description_unchecked	Not checked
+mtrl_chip_close_icon_content_description	%1$s entfernen
+mtrl_exceed_max_badge_number_content_description	%1$d adetten fazla yeni bildirim
+mtrl_exceed_max_badge_number_suffix	%1$d%2$s
+mtrl_picker_a11y_next_month	Aldatu hurrengo hilabetera
+mtrl_picker_a11y_prev_month	Aldatu aurreko hilabetera
+mtrl_picker_announce_current_selection	Aktuelle Auswahl: %1$s
+mtrl_picker_announce_current_selection_none	none
+mtrl_picker_cancel	Abbrechen
+mtrl_picker_confirm	Aceptar
+mtrl_picker_date_header_selected	%1$s
+mtrl_picker_date_header_title	Atlasiet datumu
+mtrl_picker_date_header_unselected	Data e zgjedhur
+mtrl_picker_day_of_week_column_header	Coloana cu zile: %1$s
+mtrl_picker_end_date_description	End date %1$s
+mtrl_picker_invalid_format	Format incorrect
+mtrl_picker_invalid_format_example	Adibidea: %1$s
+mtrl_picker_invalid_format_use	Brug: %1$s
+mtrl_picker_invalid_range	Ibanga elingavumelekile.
+mtrl_picker_navigate_to_current_year_description	Navigate to current year %1$d
+mtrl_picker_navigate_to_year_description	Buka tahun %1$s
+mtrl_picker_out_of_range	Buite reeks: %1$s
+mtrl_picker_range_header_only_end_selected	Data d'inici - %1$s
+mtrl_picker_range_header_only_start_selected	%1$s - Data di fine
+mtrl_picker_range_header_selected	%1$s - %2$s
+mtrl_picker_range_header_title	Atlasiet diapazonu
+mtrl_picker_range_header_unselected	Data di inizio - Data di fine
+mtrl_picker_save	Desa
+mtrl_picker_start_date_description	Start date %1$s
+mtrl_picker_text_input_date_hint	Dagsetning
+mtrl_picker_text_input_date_range_end_hint	Amaiera-data
+mtrl_picker_text_input_date_range_start_hint	Begindatum
+mtrl_picker_text_input_day_abbr	N
+mtrl_picker_text_input_month_abbr	H
+mtrl_picker_text_input_year_abbr	J
+mtrl_picker_today_description	Today %1$s
+mtrl_picker_toggle_to_calendar_input_mode	Aldatu egutegiaren idazketa-metodora
+mtrl_picker_toggle_to_day_selection	Dodirnite da prebacite na odabir dana
+mtrl_picker_toggle_to_text_input_mode	Aldatu testua idazteko modura
+mtrl_picker_toggle_to_year_selection	Dodirnite da prebacite na odabir godine
+mtrl_switch_thumb_group_name	circle_group
+mtrl_switch_thumb_path_checked	M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16
+mtrl_switch_thumb_path_morphing	M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16
+mtrl_switch_thumb_path_name	circle
+mtrl_switch_thumb_path_pressed	M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16
+mtrl_switch_thumb_path_unchecked	M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16
+mtrl_switch_track_decoration_path	M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16
+mtrl_switch_track_path	M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16
+mtrl_timepicker_cancel	Abbrechen
+mtrl_timepicker_confirm	Aceptar
+multiple	Beberapa
+multiple_expert_solutions	Maraming Expert Solutions
+multiple_solution_limit_tip	Anda telah mencapai batasnpada beberapa solusi
+native_body	Body
+native_headline	Anzeigentitel
+native_media_view	Controis multimedia
+nav_app_bar_navigate_up_description	Desplazarse hacia arriba
+nav_app_bar_open_drawer_description	Apri riquadro di navigazione
+need_more_coins	Brauchst du mehr Coins?
+network_error_toast	Download failed
+new_home_all	All
+new_home_ask_tutor	Ask tutor...
+new_home_create	Buat
+new_home_detector	AI Detector
+new_home_empty	Lalabas dito ang iyong kamakailang pag-aaral.
+new_home_error	Hindi ma-load ang kamakailang pag-aaral. I-tap para subukang muli.
+new_home_exam_prep	Esami
+new_home_failed	Errore
+new_home_filter	Filter
+new_home_filter_count	%1$s (%2$d)
+new_home_flashcards	Fichas
+new_home_hero_subtitle	Mga hakbang-hakbang na solusyon.
+new_home_humanizer	AI Humanizer
+new_home_just_now	Agora
+new_home_lecture_notes	Appunti di lezione
+new_home_mini_games	Maliliit na Laro
+new_home_podcast	Podcast
+new_home_quiz	Kuis
+new_home_recent	Estudio reciente
+new_home_snap	Foto & Selesaikan
+new_home_study_guide	Gabay sa Pag-aaral
+new_home_study_set	Lern-Sets
+new_home_study_sets	Conjuntos de estudio
+new_home_tool_page	Halaman alat %1$d dari %2$d
+new_home_try_now	Coba Sekarang
+new_home_tutor	Guru Papan Tulis
+new_home_tutor_subtitle	Ang iyong AI tutor ay nagsasalita, gumuhit, 
+new_home_unavailable	Fitur ini belum tersedia di Android.
+new_home_writing	Escribe
+new_home_yesterday	Ayer
+next_month	Next month
+no	HAYIR
+no_ads_and_higher_accuracy	Niente annunci e maggiore accuratezza
+no_ads_faster_answers	Keine Werbung, schnellere Antworten
+no_graph	Grafik yok
+no_history_yet	Aucun historique pour l'instant!
+no_internet_connection	Keine Internetverbindung
+no_it_needs_improvement	Hindi, kailangan pa ng pagbuti.
+no_need_for_typing	No hace falta escribir. Solo haz una foto y deja que la IA haga su magia.
+no_payment_now_cancel_anytime	Nessun pagamento ora e annullabile in qualsiasi momento
+no_thanks	Hindi, salamat
+no_valid_content	Aucun contenu valide reconnu
+not_enough_diamonds	Gemas insuficientes
+not_enough_steps	Faltan pasos
+not_in_school	Fuera del sistema educativo
+not_recognized	Hindi nakilala
+not_set	Ayisethiwe
+notifications_permission_confirm	Allow
+notifications_permission_decline	Don't allow
+notifications_permission_title	Allow app to send you notifications?
+ob_accuracy_description	Ang mga sagot ay sinusuri ng mga nangungunang modelo ng AI para sa maximum na katumpakan.
+ob_accuracy_title	Flermodellverifiserte svar
+ob_aio_subtitle	Auto-generate study guides, quizzes, and flashcards from your questions and lectures, You own the grade.
+ob_aio_title	Convierte Todo en Tu Herramienta de Estudio Definitiva
+ob_business_value_cta	Commencer
+ob_business_value_subtitle	Ang pinakamatalinong paraan upang mailarawan, ma-verify, at makabisado ang mga konsepto ng negosyo.
+ob_business_value_title	Business-Konzepte meistern
+ob_common_back	Back
+ob_common_continue	Fortsett
+ob_education_community	Collegio comunitario
+ob_education_high_school	Gymnasium
+ob_education_middle_school	Escuela media
+ob_education_others	Altri
+ob_education_subtitle	Adaptado a tus metas
+ob_education_title	Ano ang antas ng iyong edukasyon?
+ob_education_university	Unibersidad at kolehiyo
+ob_general_value_subtitle	Ang mga kumplikadong konsepto ay pinaghiwa-hiwalay sa mga malinaw na paliwanag at visual na may katuturan.
+ob_general_value_title	Besser Verstehen, Visuell
+ob_medicine_value_subtitle	Ang mga siksik na lecture ay nagiging malinaw na mga visual na mekanismo, na may spaced practice na ginagawa itong dumikit.
+ob_medicine_value_title	Ginawang Memorable ang Gamot
+ob_onboarding_exam_date_calendar_confirm	%1$s OK
+ob_onboarding_exam_date_days_left_one	1 Tag
+ob_onboarding_exam_date_days_left_other	%1$d araw ang natitira
+ob_onboarding_exam_date_in_2_days	2 nap
+ob_onboarding_exam_date_in_3_days	3 nap
+ob_onboarding_exam_date_in_7_days	7 nap
+ob_onboarding_exam_date_pick	Data
+ob_onboarding_exam_date_selected_title	Data da prova
+ob_onboarding_exam_date_subtitle	Aayusin namin ang iyong pagsusuri, pagsasanay, at mga kunwaring pagsusulit sa iyong deadline.
+ob_onboarding_exam_date_title	Kailan ang araw ng pagsusulit?
+ob_onboarding_exam_date_tomorrow	Besok
+ob_onboarding_exam_no_results	Ingen treff. Fortsett med teksten du skrev.
+ob_onboarding_exam_search_placeholder	Escribe examen o materia
+ob_onboarding_exam_subtitle	Enter your course, exam, or subject, or choose a quick pick below. Solvely will use it to create a personalized exam prep plan for you.
+ob_onboarding_exam_title	Ano ang pinaghahandaan mo?
+ob_onboarding_goal_daily_body	Repasa clase, tareas y conceptos a tu ritmo.
+ob_onboarding_goal_daily_title	Araw-araw na Pag-aaral
+ob_onboarding_goal_exam_body	Buat rencana terfokus untuk topik, ujian tiruan, dan peningkatan skor.
+ob_onboarding_goal_exam_title	Eksamen
+ob_onboarding_goal_subtitle	Solvely adatta il primo avvio a come vuoi imparare.
+ob_onboarding_goal_title	Ana
+ob_onboarding_grade_elementary	Elementary School
+ob_onboarding_grade_subtitle	Adaptamos la experiencia de estudio a sus metas
+ob_onboarding_grade_title	Ano ang antas ng edukasyon ng iyong anak?
+ob_onboarding_role_parent	Foreldre
+ob_onboarding_role_student	Heltidsstudent
+ob_onboarding_role_subtitle	Jadi kami tahu apa yang harus diprioritaskan untuk Anda
+ob_onboarding_role_teacher	Vychovatel
+ob_onboarding_role_title	Chi sta usandoSolvely?
+ob_onboarding_subtitle	Aulas visuais ao vivo com Common Core. Pergunte enquanto aprende.
+ob_onboarding_title	Dein 1:1 Whiteboard-Tutor
+ob_onboarding_value_intro_baseline_caption	Startniveau
+ob_onboarding_value_intro_plan_body	100 juta+ Bank Soal
+ob_onboarding_value_intro_plan_title	Ekspertverif.
+ob_onboarding_value_intro_practice_body	Latihan Nyata
+ob_onboarding_value_intro_practice_title	Deneme
+ob_onboarding_value_intro_readiness_caption	Zielniveau
+ob_onboarding_value_intro_review_body	Acha pontos fracos
+ob_onboarding_value_intro_review_title	Analisi
+ob_onboarding_value_intro_subtitle	Solvely identifies the topics that matter most, then builds textbook-aligned review and exam-style practice around them.
+ob_onboarding_value_intro_title	Persiapan yang Dipersonalisasi untuk 
+ob_scan_subject_subtitle	Ajukan pertanyaan apa pun dan dapatkan penjelasan mendetail tentang 50+ subjek.
+ob_scan_subject_title	Instant Solutions,
+ob_social_continue	Fortsett
+ob_social_proof_ep_user1_content	Creo piani e simulazioni senza cramming. Mi aiuta molto per gli esami.
+ob_social_proof_ep_user1_name	Lucas Carter
+ob_social_proof_ep_user1_subtitle	Estudante, finais
+ob_social_proof_ep_user1_title	Mag-aral ng mga plano nang walang cramming
+ob_social_proof_ep_user2_content	Ini membantu saya mempelajari anatomi dan menghafal banyak hal dalam waktu singkat dengan lebih sedikit stres.
+ob_social_proof_ep_user2_name	Ava Martinez
+ob_social_proof_ep_user2_subtitle	Anatomiestudentin
+ob_social_proof_ep_user2_title	Kevesebb stressz
+ob_social_proof_ep_user3_content	Ini membuat Anda siap bahkan dari nol, dengan rekap cepat dan tes sebelum ujian.
+ob_social_proof_ep_user3_name	Zoe Patel
+ob_social_proof_ep_user3_subtitle	Alumno de examen
+ob_social_proof_ep_user3_title	Bereit ab null
+ob_social_proof_ep_user4_content	Ginamit ko ito para sa paghahanda sa pagsusulit sa pag-access sa unibersidad. Ginawa nitong mas madaling maunawaan ang mahihirap na problema sa matematika.
+ob_social_proof_ep_user4_name	Sophia Johnson
+ob_social_proof_ep_user4_subtitle	Acceso universidad
+ob_social_proof_ep_user4_title	Aide aux vrais exams
+ob_social_proof_ep_user5_content	Carica file e dettagli. Trasforma i materiali in un percorso di test.
+ob_social_proof_ep_user5_name	Ethan Brooks
+ob_social_proof_ep_user5_subtitle	Materi pelajaran diunggah
+ob_social_proof_ep_user5_title	Dateien zu Praxis
+ob_social_proof_exam_plans_caption	Eksamensplaner
+ob_social_proof_questions_caption	Domande risolte
+ob_social_proof_ratings_caption	5 csillag
+ob_social_proof_title_parent	Ang kasama sa pag-aaral na talagang kumukuha ng iyong anak
+ob_social_title	Ang kasama sa pag-aaral na talagang nakakakuha sa iyo
+ob_source_appstore	App Store
+ob_source_friends	Amici/famiglia
+ob_source_google	Busca Google
+ob_source_instagram	Instagram
+ob_source_news	Balita/artikulo/blog
+ob_source_other	Altro (es. X, Reddit, Discord, ecc.)
+ob_source_subtitle	Ci piacerebbe sapere come ci hai trovato
+ob_source_tiktok	TikTok
+ob_source_title	Bagaimana Anda mendengar tentang Solvely?
+ob_source_youtube	YouTube
+ob_study_tool_subtitle_parent	Auto-generate study guides, quizzes, and flashcards from your child's questions and lectures, they own the grade.
+ob_study_tool_title_parent	Convierte cualquier cosa en la herramienta de estudio definitiva
+ob_subject_arts	Artes
+ob_subject_business	Affari ed economia
+ob_subject_general	Allgemeinbildung
+ob_subject_math	Matematika
+ob_subject_medicine	Kedokteran & Kesehatan
+ob_subject_science	Agham at Engineering
+ob_subject_social	Agham Panlipunan at Humanidad
+ob_subject_subtitle	Aide experte garantie
+ob_subject_title	Ano ang iyong kasalukuyang pinag-aaralan?
+ob_welcome_excel	Destaque em provas
+ob_welcome_get_started	Kezdje el
+ob_welcome_master	Domina tu plan
+ob_welcome_title	Ace every challenge with Solvely.ai
+ob_welcome_trusted	Betrodd av studenter kl
+ob_writing_onboarding_subtitle	Check for AI-generated text and make your writing sound more natural.
+ob_writing_onboarding_title	Besser schreiben.
+ocr_supplement_2004_subtitle	To get the best answer, type the missing text below or skip and solve anyway.
+ocr_supplement_2004_title	Question looks incomplete
+ocr_supplement_hint	Type instructions
+off_62	62% off
+off_77	77% off
+offline_dialog_image_description	Aikoni
+offline_dialog_text	Agradecemos o seu interesse.
+offline_notification_title	Anda kembali online. Mari kita lanjutkan progres sebelumnya
+offline_notification_title_with_advertiser	Anda kembali online. Lanjutkan mempelajari tentang %s
+offline_opt_in_confirm	Aceptar
+offline_opt_in_decline	Cha ngiyabonga
+offline_opt_in_message	Jakinarazpen bat bidaliko dizugu iragarlearen gunerako esteka batekin.
+offline_opt_in_title	Abre el anuncio cuando vuelvas a conectarte a Internet
+ok	Aceptar
+one_time_offer	Einmaliges Angebot
+one_time_offer_1	EINMALIGES ANGEBOT
+only_price	Apenas %1$s%2$.2f
+other_languages	Altre lingue
+our_powerful_ai	Our powerful AI system breaks down each question into a step-by-step solution that is easy to understand for everyone.
+out_of_coins	Jetonlar bitti mi?
+out_of_gems	Ficou sem gemas? 
+parent	Elternteil
+part_time_learner	Apprenant
+password_toggle_content_description	Afficher le mot de passe
+past_questions_and_solutions	Past questions and solutions will be saved on this page. More features will be offered in the future to help you with your studies.
+path_password_eye	M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z
+path_password_eye_mask_strike_through	M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+path_password_eye_mask_visible	M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+path_password_strike_through	M3.27,4.27 L19.74,20.74
+payment_issues	Masalah pembayaran: Pastikan pembayaran berhasil dan cek email terkait kegagalan pembayaran. Jika pembayaran gagal, informasi langganan mungkin tidak ditampilkan.
+photo_limit_toast	Batas 5 foto. Ingin menambahkan lagi? Edit foto kamu di bawah.
+photograph_subject_chemistry	Chemie
+photograph_subject_math	Matematica
+photograph_subject_physics	Fisica
+photos	Foto
+play_store_error_msg	Harap periksa apakah akun Google Anda sudah masuk
+please_ensure_the_complete	Assure-toi que toute la question soit dans le cadre
+please_hold_still_and_take	Bitte ruhig halten und ein klareres Bild der Frage aufnehmen
+please_make_sure_you	Bitte stelle sicher, dass du bei deinem Google-Play-Konto angemeldet bist. Falls nicht, melde dich zuerst an.
+please_try_again_later	Pakisubukan muli mamaya
+please_use_page_back	Gamitin ang back button sa page ng pagsusulit upang i-save o iwanan ang iyong pagsusulit.
+please_wait_the_answer	Attendi, la risposta sta per arrivare.
+plus	PLUS
+poor_formatting	Format buruk
+preference_copied	"%1$s" blev kopieret til udklipsholderen.
+previous_month	Previous month
+primary_school	Elementarya
+privacy_policy	Informativa sulla privacy
+pro	Pro
+project_id	solvely-a3b82
+provide_quick_answers	Provide quick and accurate answers to difficult questions in mathematics, science, and chemistry, helping reduce learning barriers.
+purchase_failed	Acquisto non riuscito, riprova
+push_chem_banner_subtitle	Tap to view your molecule.
+push_chem_banner_title	Structure generated!
+q_text	D
+qr_login_allow_camera	Allow camera
+qr_login_auth_failed	Accesso non riuscito. Aggiorna il codice QR e riprova.
+qr_login_camera	Allow camera access to scan the QR code.
+qr_login_camera_unavailable	Camera unavailable. Please try again.
+qr_login_continue	Accedi
+qr_login_desktop_title	Aproveite mais recursos exclusivos no desktop
+qr_login_expired	Der QR-Code ist abgelaufen. Aktualisiere ihn auf der Website und scanne ihn erneut.
+qr_login_help_one	1. Nella finestra pop-up "Pagina di destinazione" - "Accedi".
+qr_login_help_title	Dimana kode QRnya?
+qr_login_help_two	2. Sa "Homepage" - "Mga Setting" - "Pag-sync sa pagitan ng mga device"
+qr_login_invalid	Code QR invalide
+qr_login_mobile_required	Para i-sync ang mobile data sa web, mag-log in muna sa mobile
+qr_login_network	Hindi masuri ang QR code. Pakisubukang muli.
+qr_login_retry	Digitalize novamente
+qr_login_same_account	Anda sudah masuk sebagai %1$s
+qr_login_scanning	Arahkan kamera ke kode QR Solvely.
+qr_login_session	Akun Anda berubah. Tutup halaman ini dan coba lagi.
+qr_login_step_login	2. Finden Sie "Mobiles Konto synchronisieren" in den Kontoeinstellungen oder "Mit mobilem Konto anmelden", wenn Sie sich auf der Website anmelden
+qr_login_step_one	1. Bisitahin ang solvely.ai sa desktop
+qr_login_step_two	2. Find QR code to scan
+qr_login_success_mobile	Anda telah masuk dengan akun web
+qr_login_success_return	Jumping to homepage...
+qr_login_success_title	Account sincronizzato
+qr_login_success_web	Anda telah masuk di web dengan akun ini
+qr_login_title	Escanea para sincronizar la cuenta
+question	Domanda
+question_video_load_failed_retry	Hindi na-load ang video. I-tap para subukang muli.
+re_answer_button	Erneut beantworten
+reactivate_subscription	Reactivate
+recent_delete_message	Anda menghapus audio dan catatan secara permanen. Hal ini tidak dapat dibatalkan.
+recent_delete_title	Delete note?
+renews_on	Erneuerung am
+renews_price	Magre-renew sa halagang %1$s Maaari kang magkansela anumang oras.
+renews_price_tips	1.er mes %1$s; se renueva a %2$s; cancela en cualquier momento
+renews_week_price_tips	1st week %1$s; renews at %2$s; cancel anytime
+request_loading	Humihiling ng koneksyon sa network
+restore	Restaurar
+retake_photo	Ambil ulang foto
+right_answer	Jawaban benar
+s1	Afbeelding opslaan
+s2	Advertentie toestaan om afbeelding op te slaan in fotogalerij?
+s3	Aanvaar
+s4	Ablehnen
+s5	Agenda-afspraak maken
+s6	Advertentie toestaan om een agenda-afspraak te maken?
+s7	Annonce test
+save_50	%
+save_90	SAVE 90%
+save_failed_toast	Error al guardar
+save_success_toast	In Fotos gespeichert!
+scan	Escanear
+scan_and_solve	1. Escanea y resuelve
+search	Ara
+search_menu_title	Ara
+searchbar_scrolling_view_behavior	com.google.android.material.search.SearchBar$ScrollingViewBehavior
+searchview_clear_text_content_description	Clear text
+searchview_navigation_content_description	Back
+see_all	Alle anzeigen
+see_answer	Antwort anzeigen
+select_the_full_question	Pilih pertanyaan lengkap
+show_solving_steps	Ipakita ang mga hakbang sa paglutas
+side_sheet_accessibility_pane_title	Side Sheet
+side_sheet_behavior	com.google.android.material.sidesheet.SideSheetBehavior
+simplify	Pasimplehin
+single	Einfach
+skip	Atla
+slow	Lambat
+snap_another	Ambil lagi
+snap_solve_succeed	Capture, resolva, conquiste!
+solution_try_again_3	Diselesaikan dengan
+solution_try_again_4	Altro da provare
+soluttion	Solusi
+solve	Lutasin
+solvely	Solvely
+solvely_ai	Solvely AI
+solvely_fail	Bigo ang Solvely
+solvi	Solvi
+solving_modes	Mga Solving Mode
+solving_steps	Langkah penyelesaian
+something_went_wrong	Erro. Toque para tentar
+sorry_for_letting_you_down	Ci dispiace averti deluso.
+sp_cancel_failed	Cancel failed, please try again
+sp_cancel_result_desc	Your subscription has been successfully cancelled. You'll still have access until %1$s.
+sp_cancel_result_desc_no_date	Your subscription has been successfully cancelled. You'll still have access until the end of your current billing period.
+sp_cancel_result_title	Subscription Cancelled
+sp_cancel_success	Subscription cancelled
+sp_reactivate_failed	Reactivate failed, please try again
+sp_reactivate_result_desc	Your subscription has been reactivated. You won't lose access to premium features.
+sp_reactivate_result_title	Subscription Reactivated
+sp_reactivate_success	Subscription reactivated
+sp_renews_label	Renews:
+sp_result_ok	OK
+sp_status_active	Active
+sp_status_label	Status:
+specialized_solvely_ai_problem_solving	Problem solving AI specializzato di Solvely
+ss_create_allow	Allow and Continue
+ss_create_allow_camera	Allow Camera
+ss_create_another_file	Choisir un autre fichier
+ss_create_camera_permission	Allow camera access to take photos, or choose Photos.
+ss_create_camera_photos	Appareil photo
+ss_create_check_again	Check again
+ss_create_consent_message	Pinagsasama ng Solvely AI ang aming teknolohiya sa pag-aaral at mga modelo mula sa OpenAI (ChatGPT), Anthropic (Claude), at Google (Gemini) para gumawa ng mga sagot, paliwanag, at materyal sa pag-aaral na angkop sa iyo.
+ss_create_consent_title	Abilitare Solvely AI?
+ss_create_deselect_all	Alisin sa pagkakapili ang lahat
+ss_create_drive	Google Drive
+ss_create_drive_unavailable	Google Drive is not available. Install Google Drive or choose Files to use another document provider.
+ss_create_edit_photo	Edit photo
+ss_create_error	Ada yang tidak beres. Silakan coba lagi.
+ss_create_file_import	Dateiimport
+ss_create_file_limits	PDF and PowerPoint: up to 500 MB. Word and APKG: up to 10 MB.
+ss_create_files	Archivos
+ss_create_flashcards	Buat kartu flash dari
+ss_create_focus	Beritahu kami fokus Anda (Opsional)
+ss_create_formats	PDF, PPT, PPTX, DOC, DOCX, APKG
+ss_create_guide	Buat panduan belajar dari
+ss_create_leave_message	Hochgeladene Materialien bleiben erhalten. Nicht hochgeladene Fotos werden verworfen.
+ss_create_limit	Batas unggahan tercapai. Materi Anda telah disimpan.
+ss_create_name	Assegna un nome alla nota
+ss_create_next	Avanti
+ss_create_not_now	Huwag Muna
+ss_create_page_limit	Kami hanya dapat memproses hingga 50 halaman yang dipilih
+ss_create_pages	Pilih halaman yang akan dibuat
+ss_create_pdf_error	Could not upload or preview this file. Try again or choose another file.
+ss_create_pdf_import	Impor PDF
+ss_create_pdf_password	Ang PDF na ito ay protektado ng password. Pumili ng naka-unlock na PDF.
+ss_create_photo_count	%1$d Fotos
+ss_create_photo_import	Fotoimport
+ss_create_photo_limit	Choose up to 30 photos
+ss_create_photo_set	Conjunto de fotos (%1$d)
+ss_create_ppt_import	Impor PowerPoint
+ss_create_quiz	Buat kuis dari
+ss_create_remove_photo	Delete photo
+ss_create_save	Guardar
+ss_create_selected	Dipilih (%1$d)
+ss_create_start	Empezar a generar
+ss_create_storage_error	Could not restore your previous creation. Retry before submitting.
+ss_create_take_photo	Ambil foto
+ss_create_title	Judul
+ss_create_unknown	Ang resulta ng paglikha ay hindi nakumpirma. Tingnan muli o tingnan ang iyong Mga Set ng Pag-aaral. Hindi na muling isusumite ang iyong mga materyales.
+ss_create_unsupported	Choisissez un fichier PDF, PowerPoint, Word ou APKG.
+ss_create_untitled	Catatan tanpa judul
+ss_create_upload_hint	Kami hanya dapat memproses 50 halaman pertama
+ss_create_view_sets	Lernsets ansehen
+ss_create_word_import	Impor kata
+start_3_day_free_trial	Avvia prova gratuita di 3 giorni
+start_solving	Comece a Resolver
+status_analyzing	Analisando...
+status_bar_notification_info_overflow	+999
+status_fail	Belum terselesaikan
+status_recognize_fail	Erkennung fehlgeschlagen
+status_refund	Belum terselesaikan
+status_success	Abgeschlossen
+step1	Hakbang 1
+step2	Hakbang 2
+step_by_step	Des solutions
+step_by_step_solution	Hakbang-hakbang na Solusyon
+streak_bonus	Bono de racha
+strong_in_math_and_logic	Fort en Maths & Logique
+submit	Enviar
+submit_and_re_answer	Enviar e responder novamente
+submit_only	Apenas enviar
+summary_collapsed_preference_list	%1$s %2$s
+switch_model_for_higher	Cambia modello per maggiore precisione
+switch_model_more_accurate	Ganti model-Lebih akurat
+switch_modes	Cambiar modo
+take_a_clear_picture_of_your_question	Ambil foto pertanyaan Anda dengan jelas
+take_a_picture	Ambil foto pertanyaan Anda
+tap_to_read_thoughts	I-tap para basahin ang mga pag-iisip
+tell_solvely_what_s_wrong	Beri tahu Solvely apa yang salah
+tell_us_what_s_wrong	Ipaalam sa amin ang problema o ang nagustuhan mo...
+terms_conditions	Conditions
+thank_you_for_liking_solvely	Gracias por gustarte Solvely.
+thanks_for_using_solvely	Danke, dass du Solvely verwendest!
+thanks_for_your_feedback	Gracias por tus comentarios. Los tendremos en cuenta de cara al futuro.
+the_question_may_be_incomplete	La pregunta puede estar incompleta y la respuesta es solo de referencia.
+the_server_isnt_responding	Der Server antwortet nicht
+there_are_several	Ada beberapa kemungkinan penyebab masalah ini:
+third_party_model	Drittanbieter-Modell
+this_will_help_us_offer_you	Ini membantu kami memberikan pengalaman yang lebih baik. Tenang, privasi Anda terlindungi
+thought_for	%1$ss nachgedacht
+tight_on_budget	Anggaran terbatas?
+time_split	:
+to_watch_the_ad	Para mapanood ang Ad at makakuha ng LIBRENG Coins, pakikonekta sa internet at subukang muli.
+toast_max_4_pic	Pumili ng hanggang apat na larawan.
+toast_select_pic_not_picker	Select up to four images. Long press to select.
+too_complex	Demasiado complejo
+too_many_ads	Demasiados anuncios
+too_much_detail	Demasiado detalle
+too_slow	Demasiado lento
+true_text	Benar
+try_again	Coba lagi
+try_for_0	Essayer pour $0.00
+tt_00_00	00:00
+tt_ad_close_text	Ad closed
+tt_ad_data_error	Response data error
+tt_ad_is_closed	Ads Closed
+tt_ad_logo_txt	AD
+tt_add_bad_reason	Add the reason you think bad
+tt_adslot_empty	No request ad slot
+tt_adslot_id_error	Illegal ad slot id
+tt_adslot_size_empty	Empty ad slot size
+tt_app_empty	No request app
+tt_bad	Bad
+tt_banner_ad_load_image_error	Banner loading failed
+tt_choose_language	ar
+tt_comment_num	%1$s Reviews
+tt_content_type	Http content type error
+tt_count_down_view	Atla
+tt_dislike_header_tv_back	Back
+tt_dislike_header_tv_title	Pilih
+tt_display_error	Anzeigefehler
+tt_done	Bitti
+tt_error_access_method_pass	Illegal access method
+tt_error_ad_able_false_msg	Prohibit request ads by compliance, please check GDPR settings
+tt_error_ad_type	Illegal ad type
+tt_error_adtype_differ	Ad type error
+tt_error_apk_sign_check_error	Illegal apk sha1 value
+tt_error_bidding_type	Placement is not bidding type, please check placement bidding type
+tt_error_code_adcount_error	Incorrect number of ad
+tt_error_code_click_event_error	Click event error
+tt_error_device_ip	Please check the country of the IP of the ad requesting device in service country
+tt_error_empty_content	IP is empty or ua is empty
+tt_error_image_size	Illegal image size
+tt_error_interstitial_version	The sdk version used for the new insertion style is too low. Please upgrade to version 3550 and above
+tt_error_media_id	Illegal media id
+tt_error_media_type	Illegal media type
+tt_error_new_register_limit	New ad slot exceeded daily request limit
+tt_error_origin_ad_error	Origin type error
+tt_error_package_name	Package name error
+tt_error_redirect	Redirect error
+tt_error_request_invalid	Invalid request
+tt_error_slot_id_app_id_differ	SlotId and AppId match error
+tt_error_splash_ad_type	Splash ad type error
+tt_error_union_os_error	Os type error
+tt_error_union_sdk_too_old	Sdk version too low
+tt_error_unknow	Unknown error
+tt_error_update_version	Please update to version 2310 or later
+tt_error_verify_reward	Reward verify error
+tt_feedback_experience_text	Continuaremos mejorando nuestro servicio.
+tt_feedback_submit_text	Anda sudah mengirim masukan! Jangan kirim lagi.
+tt_feedback_thank_text	Gracias por tus comentarios.
+tt_feel_hint	Beri tahu kami kesan Anda
+tt_frequent_call_erroe	Ad requests are too frequent
+tt_full_screen_skip_tx	It can be skipped after 5 seconds
+tt_good	Baik
+tt_init_setting_config_not_complete	Setting initialization is not completed
+tt_insert_ad_load_image_error	Interstitial loading failed
+tt_lack_android_manifest_configuration	Initialization check error, please check the AndroidManifest
+tt_like_this_ad	Like this ad?
+tt_list_end_tip	Anda telah melihat semua kandungan
+tt_load_creative_icon_error	Icon loading failed
+tt_load_creative_icon_response_error	Icon loading error
+tt_loading_more	Loading more...
+tt_logo_cn	AD
+tt_logo_en	Ad
+tt_more_copy_link	Copia Link
+tt_more_history	Cronologia
+tt_more_open_browser	Abrir En Navegador
+tt_more_report	Bildir
+tt_more_retry	Coba Lagi
+tt_more_title	Daha Fazla
+tt_msgPlayable	Finish playing to get rewards
+tt_multiple_ad_indicator	Anzeige %1$d von %2$d
+tt_multiple_playable_next_ad_tips	Next Ad
+tt_multiple_playable_wait_tips	Next ad in %1$ds
+tt_negtiveBtnBtnText	Esci
+tt_negtive_txt	Abbrechen
+tt_net_error	Network error
+tt_no_ad	No ad
+tt_no_ad_parse	Parsing data without ad
+tt_no_network	Network is unavailable, please try again later.
+tt_not_bad	Biasa
+tt_other_reason	Alasan lainnya
+tt_parse_fail	Parsing error
+tt_postiveBtnText	Devam Et
+tt_postiveBtnTextPlayable	Continua a riprodurre
+tt_postive_txt	Aceptar
+tt_privacy_title	Datenschutzrichtlinie
+tt_reder_ad_load_timeout	Template loading timeout
+tt_render_diff_template_invalid	Template diff invalid
+tt_render_fail_meta_invalid	Template invalid
+tt_render_fail_template_parse_error	Template parsing error
+tt_render_fail_timeout	Render timeout
+tt_render_fail_unknown	Render failed unknown
+tt_render_main_template_invalid	Main template invalid
+tt_render_render_parse_error	Render parsing failed
+tt_report_this_ad	Berikan masukan untuk iklan ini agar kami bisa meningkatkan kualitas iklan
+tt_request_body_error	Request entity is empty
+tt_request_pb_error	Http request pb error
+tt_reward_feedback	Comentarios
+tt_reward_full_skip	%1$s saniye sonra atla
+tt_reward_msg	Guarda l'intero video per richiedere il tuo premio
+tt_reward_screen_skip_tx	Atla
+tt_ror_code_show_event_error	Show event error
+tt_select_reason	Harap pilih alasan
+tt_skip_ad_time_text	Ignora dopo %ds secondi
+tt_slide_up_3d	wipe up
+tt_splash_ad_load_image_error	Splash loading failed
+tt_splash_brush_mask_hint	Jump to details page or third party application
+tt_splash_brush_mask_title	Slide or click to Polish
+tt_splash_cache_expired_error	Cache expired
+tt_splash_cache_parse_error	Cache parsing failed
+tt_splash_default_click_shake	Shake or click to learn more
+tt_splash_not_have_cache_error	No splash cache
+tt_splash_rock_text	Go to details page or third-party application
+tt_splash_rock_top_text	Shake or click the icon
+tt_splash_wriggle_text	Go to details page or third-party application
+tt_splash_wriggle_top_text	Twist the phone
+tt_splash_wriggle_top_text_style_17	Twist the phone or tap the icon
+tt_suggestion_commit	Absenden
+tt_sys_error	System error
+tt_template_load_fail	main template load fail !
+tt_try_now	Coba sekarang
+tt_video_bytesize	Dados
+tt_video_dial_phone	Appeler
+tt_video_download_apk	Descargar ahora
+tt_video_mobile_go_detail	Consulter
+tt_video_retry_des_txt	Caricamento non riuscito. Riprova.
+tt_video_without_wifi_tips	Bei der Wiedergabe dieses Inhalts werden %.2f MB Daten verbraucht
+tt_wap_empty	No request wap
+tt_web_title_default	Advertise
+tutor_photo_confirm	Conferma
+tutor_photo_rotate	Faire pivoter la photo
+ucrop_crop	Bijsnijden
+ucrop_error_input_data_is_absent	Both input and output Uri must be specified
+ucrop_label_edit_photo	Edit Foto
+ucrop_label_original	Asli
+ucrop_menu_crop	Bijsnijden
+ucrop_mutate_exception_hint	Therefore, override color resource (ucrop_color_toolbar_widget) in your app to make it work on pre-L devices
+ucrop_rotate	Draaien
+ucrop_scale	Scale
+understanding_your_question	Comprensione della tua domanda...
+university	Unibersidad
+unlimited_access	Acceso ilimitado a todas las funciones
+unlimited_access_to_scan	Acceso ilimitado a Escanear y Resolver
+unlimited_access_to_top	Acceso ilimitado a modelos de primera
+unlimited_features	Funciones ilimitadas. Sin anuncios
+unlimited_models_and_features	Modelos e recursos ilimitados
+unlimited_scan_solve	Escanear y Resolver ilimitados
+unlock_ad_free_smarter_solving	Buka akses tanpa iklan, penyelesaian lebih cerdas
+unlock_answer	Antwort freischalten
+unlock_unlimited	Buka Kunci Tanpa Batas
+unlock_unlimited_followups	Buka kunci tindak lanjut tanpa batas
+unlock_with_free_trial	Buka dengan uji coba gratis
+up_to_unlimited	Bis hin zu unbegrenztem Zugang zu Top-Modellen
+upgrade	Actualizar
+upgrade_now	Actualizar ahora
+user	Benutzer
+user_id_copied_to_clipboard	Benutzer-ID in die Zwischenablage kopiert
+v7_preference_off	AF
+v7_preference_on	AAN
+video_card_4	Avisamos quando estiver pronto!
+video_feedback_1	Apakah video ini membantu?
+video_feedback_10	Faltan detalles
+video_feedback_11	Falsch
+video_feedback_12	Enviar comentario
+video_feedback_13	Annul.
+video_feedback_14	Grazie per il tuo feedback!
+video_feedback_2	Ainda bem! Valeu.
+video_feedback_3	Hai mancato il bersaglio?
+video_feedback_4	Beri tahu kami apa yang salah.
+video_feedback_5	Qualcosa non va? Raccontacelo: lo miglioreremo.
+video_feedback_6	Masyadong mabilis ang video
+video_feedback_7	Anzeige-Fehler
+video_feedback_8	Baixa qualidade
+video_feedback_9	Anlamak zor
+video_success_banner_subtitle	Appuyez pour voir la logique prendre vie.
+video_success_banner_title	Na-unlock ang paliwanag sa video!
+view_all_plans	View all plans
+view_followup_history	Lihat riwayat tindak lanjut
+view_in_full_screen	Lihat layar penuh
+vip_buy_off	-70%
+voice_hold_to_speak	Halten zum Sprechen
+voice_mic_permission_required	Izin mikrofon diperlukan untuk input suara
+voice_recognition_failed	Nabigo ang voice recognition, pakisubukan ulit
+voice_release_to_end	Bitawan para tapusin
+voice_service_init_failed	Error al inicializar el servicio de voz
+vs_text	VS
+was_the_solution_helpful	Apakah solusi ini membantu?
+watch	Ansehen
+watch_a_quick_ad_to	Guarda un breve annuncio per ottenere 25 MONETE GRATIS
+watch_ad_to_solve	Guarda un annuncio per risolvere
+watch_an_ad_to_earn	Manood ng ad para kumita ng coins at makalutas pa ng mas maraming problema sa aming libreng coin mode
+watch_now	Assista agora
+watermark_label_prefix	AdMob
+week_text	week
+wel_done	Done
+wel_log_in	Log In
+wel_sign_up	Sign Up
+wel_skip	Skip
+what_grade_are_you_in	Anda di kelas berapa?
+what_grade_is_your_child_in	Anak Anda di kelas berapa?
+why_ai	Bakit AI at LLMs?
+write_a_review	Bewertung schreiben
+wrong_answer	Falsche Antwort
+wrong_step	Etapa incorreta
+x_recycler_click_load_more	Click to load more
+x_recycler_data_empty	There is no data
+x_recycler_load_error	Error, please try again
+x_recycler_load_more_message	Loading, please wait later
+x_recycler_more_not	No more data
+year	Jahr
+yearly	yearly
+yes	EVET
+yes_love_it	Ja, ich liebe es!
+you_are_currently_offline	Anda sedang offline. Periksa koneksi Anda lalu coba lagi.
+you_have_upgraded_to	Anda telah meningkatkan ke
+your_all_in	Dein All-in-One-AI-Solver
+your_feedback_helps_us	Dein Feedback hilft uns, Solvely zu verbessern!
+your_question	Ihre Frage wurde beantwortet!

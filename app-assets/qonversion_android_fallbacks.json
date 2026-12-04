@@ -1,0 +1,66 @@
+{
+ "products": [
+  {
+   "id": "solvely_plus_quarterly_premium",
+   "duration": 2,
+   "store_id": "8000006",
+   "type": 1,
+   "base_plan_id": "8000006"
+  },
+  {
+   "id": "solvely_plus_monthly_premium",
+   "duration": 1,
+   "store_id": "8000005",
+   "type": 1,
+   "base_plan_id": "8000005"
+  },
+  {
+   "id": "solvely_plus_annual_premium",
+   "duration": 4,
+   "store_id": "8000018",
+   "type": 1,
+   "base_plan_id": "8000018"
+  }
+ ],
+ "offerings": [
+  {
+   "id": "solvely_plus",
+   "tag": 1,
+   "products": [
+    {
+     "id": "solvely_plus_annual_premium",
+     "duration": 4,
+     "store_id": "8000018",
+     "type": 1,
+     "base_plan_id": "8000018"
+    },
+    {
+     "id": "solvely_plus_monthly_premium",
+     "duration": 1,
+     "store_id": "8000005",
+     "type": 1,
+     "base_plan_id": "8000005"
+    },
+    {
+     "id": "solvely_plus_quarterly_premium",
+     "duration": 2,
+     "store_id": "8000006",
+     "type": 1,
+     "base_plan_id": "8000006"
+    }
+   ]
+  }
+ ],
+ "products_permissions": {
+  "solvely_plus_quarterly_premium": [
+   "solvely_billing"
+  ],
+  "solvely_plus_monthly_premium": [
+   "solvely_billing"
+  ],
+  "solvely_plus_annual_premium": [
+   "solvely_billing"
+  ]
+ },
+ "remote_config_list": []
+}

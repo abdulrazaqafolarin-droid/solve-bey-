@@ -1,0 +1,310 @@
+/**
+ * Design Tokens - CSS Variables
+ * Generated from design-tokens.tokens.json
+ */
+
+/* ==================== Light Mode (Default) ==================== */
+:root {
+    /* Text */
+    --text-color_text_primary: #111111;
+    --text-color_text_secondary: #595C60;
+    --text-color_text_secondary_tab: #474C58;
+    --text-color_text_tertiary: #989B9E;
+    --text-color_btn_text_disable: #C4C6C9;
+    --text-color_text_brand: #007AFF;
+    --text-color_btn_text: #FFFFFF;
+    --text-solution_btn_text_disable: #AFB3C0;
+
+    /* Divider */
+    --divider-color_divider: #E6E8EA;
+    --divider-divider_secondary: #EEEEEE;
+    --exam-prep-divider_gray: #DDE1EA;
+    --exam-prep-option-selected-bg: #ECF5FF;
+    --exam-prep-option-selected-shadow: #B6D5FA;
+    --exam-prep-option-selected-marker: #B6D5FA;
+    --exam-prep-option-marker: #DCE7F3;
+
+    /* Error Success Warning */
+    --status-color_text_success: #40C700;
+    --status-color_text_warning: #F6A507;
+    --status-color_text_error: #F30A34;
+    --status-color_toast_bg_warning: #FFF6D9;
+    --status-color_toast_bg_error: #FFE9EA;
+    --status-color_toast_bg_success: #D5FBD5;
+
+    /* Foundation */
+    --foundation-color_bg_brand: #007AFF;
+    --foundation-ainotes_card_border: #A0CEFF;
+    --foundation-color_btn_bg_secondary: #ECF5FF;
+    --foundation-card_border_secondary: #E2EDFF;
+
+    /* Background */
+    --background-color_bg_primary: #FFFFFF;
+    --background-color_card_bg: #FFFFFF;
+    --background-color_bg_secondary: #F6F8FA;
+    --background-color_bg_panel: #F6F8FA;
+    --background-btn_bg_disable: #EEEEEE;
+    --background-color_bg_light_green: #F5FEF5;
+    --background-bg_warning: #FFF6D9;
+    --background-bg_error: #FFE9EA;
+    --background-bg_textbtn_02: #FFFFFF;
+    --background-btn_shadow: #0060C8;
+    --background-btn_shadow_secondary: #B6D5FA;
+
+    /* Special */
+    --special-color_toast_bg: rgba(56, 56, 56, 0.85);
+    --special-color_bg_mask: rgba(17, 17, 17, 0.5);
+    --special-text_button_background: rgba(120, 120, 128, 0.12);
+    --special-blur_mask: rgba(248, 248, 251, 0.8);
+    --special-cm_card: #FBFCFF;
+    --special-scroll_bar: rgba(120, 120, 128, 0.2);
+    --special-onboarding_card_shadow: rgba(155, 185, 199, 0.16);
+
+    /* Color BG */
+    --color_bg-thinking_card: #E8ECF0;
+    --color_bg-hight_light: rgba(255, 255, 255, 0.8);
+    --color_bg-loading: #DBDEE5;
+    --color_bg-white: #FFFFFF;
+    --color_bg-small_btn: #F3F4F9;
+    --color_bg-follow_up: #FFFFFF;
+    --color_bg-follow_up_input: #F3F4F9;
+    --color_bg-neutral_50: #F3F4F9;
+    --color_bg-asset_bar: #EDEEF3;
+    --color_bg-black: #000000;
+    --color_bg-white_secondary: rgba(255, 255, 255, 0.7);
+    --color_bg-black_secondary: #000000;
+    --color_bg-bg_textbtn01: #ECF5FF;
+
+    /* Pop Quiz */
+    --pop_quiz-green98: #CAFFB1;
+    --pop_quiz-green88: #9EE37C;
+    --pop_quiz-green100: #EAFFEA;
+    --pop_quiz-green30: #194D00;
+    --pop_quiz-green99: #EAFFB1;
+    --pop_quiz-green89: #BAE37C;
+    --pop_quiz-red42: #6B2600;
+    --pop_quiz-red92: #EB9D89;
+    --pop_quiz-red100: #FFC4B1;
+    --pop_quiz-blue100: #F4F9FF;
+    --pop_quiz-blue92: #B1CEEB;
+    --pop_quiz-blue95: #DCE7F3;
+    --pop_quiz-blue99: #DDEEFF;
+    --pop_quiz-blue98: #F5FDFF;
+    --pop_quiz-blue90: #A1D8FD;
+    --pop_quiz-red91: #FCB1BD;
+    --pop_quiz-purple95: #E0E5FF;
+    --pop_quiz-gray98: #F7F7F7;
+    --pop_quiz-gray90: #E0E0E0;
+    --pop_quiz-gray80: #CCCCCC;
+    --pop_quiz-gray95: #EEEEEE;
+    --pop_quiz-gray50: #777777;
+    --pop_quiz-gray40: #595C60;
+
+    /* Plugin & Web */
+    --plugin_web-color_bg_brand_hover: #0060C8;
+    --plugin_web-color_bg_primary_hover: #ECF5FF;
+    --plugin_web-color_bg_card_hover: #ECF5FF;
+    --plugin_web-color_bg_iap_primary: #FFCE4F;
+    --plugin_web-color_text_iap: #461702;
+    --plugin_web-color_btn_text_iap: #461702;
+
+    /* Solution */
+    --solution-btn_practice_disable_shadow: #B5B8C4;
+    --solution-solution_sc_bg: #EDEEF3;
+    --solution-btn_practice_disable: #D4D6DD;
+    --solution-solution_sc_focus: #FFFFFF;
+    --solution-progress_bar_bg: #C4CAD4;
+    --solution-progress_dot_bg: rgba(255, 255, 255, 0.3);
+    --solution-btn_bg_shaow: #E0E0E0;
+    --solution-btn_bg_success01: #CAFFB1;
+    --solution-btn_shadow_success01: #9EE37C;
+    --solution-text_success01: #194D00;
+    --solution-text_success02: #017F16;
+    --solution-text_error01: #6B2600;
+    --solution-text_error02: #A24203;
+    --solution-btn_bg_success02: #00BB13;
+    --solution-btn_shadow_success02: #159622;
+    --solution-btn_bg_error01: #FFC4B1;
+    --solution-btn_shadow_error01: #EB9D89;
+    --solution-btn_bg_error02: #F27532;
+    --solution-btn_shadow_error02: #BC6729;
+    --solution-bg_explain: #ECF5FF;
+    --solution-bg_wrong_card: #F6EFE7;
+    --solution-bg_result_correct: #EAFFEA;
+    --solution-bg_result_incorrect: #F6EFE7;
+    --solution-text_result_incorrect: #A24203;
+    --solution-bg_success: #E6FFE5;
+    --solution-bar_dot_bg: #C4CAD4;
+    --solution-bg_follow_up: #FFFFFF;
+    --solution-bg_chat: #EFF2F5;
+    --solution-bg_whiteboard: #F5F7F9;
+    --solution-bg_whiteboard_card: #FFFFFF;
+    --solution-bg_card_menu: #FFFFFF;
+    --solution-bg_steps: #FFFFFF;
+    --solution-bg_card_steps: #F5F7F9;
+    --solution-text_summary: #FF8A07;
+    --solution-bg_summary: #FFFBEC;
+    --solution-divider_summary: rgba(255, 138, 7, 0.2);
+    --solution-text_label: #007AFF;
+    --solution-bg_label: #E2EDFF;
+    --solution-test: #FFFFFF;
+
+    /* Table */
+    --table-border: rgba(0, 0, 0, 0.06);
+    --table-header_bg: #F3F4F9;
+    --table-row_secondary_bg: #F9FAFB;
+    --table-row_primary_bg: #FFFFFF;
+}
+
+/* ==================== Dark Mode ==================== */
+.dark-mode {
+    /* Text */
+    --text-color_text_primary: #F1F3F5;
+    --text-color_text_secondary: #D1D3D5;
+    --text-color_text_secondary_tab: #D1D3D5;
+    --text-color_text_tertiary: #A4A6AB;
+    --text-color_btn_text_disable: #767A81;
+    --text-color_text_brand: #51A9FE;
+    --text-color_btn_text: #FFFFFF;
+    --text-solution_btn_text_disable: #767A81;
+
+    /* Divider */
+    --divider-color_divider: #474C58;
+    --divider-divider_secondary: #2F3543;
+    --exam-prep-divider_gray: #343C49;
+    --exam-prep-option-selected-bg: #4B6E94;
+    --exam-prep-option-selected-shadow: #2A4D73;
+    --exam-prep-option-selected-marker: #95ABC4;
+    --exam-prep-option-marker: #627993;
+
+    /* Error Success Warning */
+    --status-color_text_success: #65D435;
+    --status-color_text_warning: #F6A507;
+    --status-color_text_error: #FF6269;
+    --status-color_toast_bg_warning: #483503;
+    --status-color_toast_bg_error: #4A1D26;
+    --status-color_toast_bg_success: #2D373D;
+
+    /* Foundation */
+    --foundation-color_bg_brand: #007AFF;
+    --foundation-ainotes_card_border: #51A9FE;
+    --foundation-color_btn_bg_secondary: #324B68;
+    --foundation-card_border_secondary: #2C3649;
+
+    /* Background */
+    --background-color_bg_primary: #1B212D;
+    --background-color_card_bg: #222A38;
+    --background-color_bg_secondary: #1B212D;
+    --background-color_bg_panel: #252D3E;
+    --background-btn_bg_disable: #2F3543;
+    --background-color_bg_light_green: #313D42;
+    --background-bg_warning: #483503;
+    --background-bg_error: #4A1D26;
+    --background-bg_textbtn_02: #4A5466;
+    --background-btn_shadow: #0060C8;
+    --background-btn_shadow_secondary: #0C2F52;
+
+    /* Special */
+    --special-color_toast_bg: rgba(118, 122, 129, 0.85);
+    --special-color_bg_mask: rgba(0, 0, 0, 0.5);
+    --special-text_button_background: #414855;
+    --special-blur_mask: rgba(52, 60, 73, 0.8);
+    --special-cm_card: #2F3A4B;
+    --special-scroll_bar: rgba(120, 120, 128, 0.3);
+    --special-onboarding_card_shadow: transparent;
+
+    /* Color BG */
+    --color_bg-thinking_card: #171C26;
+    --color_bg-hight_light: #929397;
+    --color_bg-loading: #4A5263;
+    --color_bg-white: #FFFFFF;
+    --color_bg-small_btn: #2F3543;
+    --color_bg-follow_up: #2F394D;
+    --color_bg-follow_up_input: #202736;
+    --color_bg-neutral_50: #374052;
+    --color_bg-asset_bar: #2D3441;
+    --color_bg-black: #000000;
+    --color_bg-white_secondary: rgba(255, 255, 255, 0.7);
+    --color_bg-black_secondary: rgba(0, 0, 0, 0.7);
+    --color_bg-bg_textbtn01: #324B68;
+
+    /* Pop Quiz */
+    --pop_quiz-green98: #7CBA5D;
+    --pop_quiz-green88: #45782C;
+    --pop_quiz-green100: #557744;
+    --pop_quiz-green30: #FFFFFF;
+    --pop_quiz-green99: #9BCF57;
+    --pop_quiz-green89: #769E39;
+    --pop_quiz-red42: #FFFFFF;
+    --pop_quiz-red92: #8F4330;
+    --pop_quiz-red100: #BD5A41;
+    --pop_quiz-blue100: #395470;
+    --pop_quiz-blue92: #0C2F52;
+    --pop_quiz-blue95: #1D3A59;
+    --pop_quiz-blue99: #1F4266;
+    --pop_quiz-blue98: #001936;
+    --pop_quiz-blue90: #456FA1;
+    --pop_quiz-red91: #6C1929;
+    --pop_quiz-purple95: #32335B;
+    --pop_quiz-gray98: #1A1A1A;
+    --pop_quiz-gray90: #393939;
+    --pop_quiz-gray80: #444444;
+    --pop_quiz-gray95: #292929;
+    --pop_quiz-gray50: #888888;
+    --pop_quiz-gray40: #D1D3D5;
+
+    /* Plugin & Web */
+    --plugin_web-color_bg_brand_hover: #0060C8;
+    --plugin_web-color_bg_primary_hover: #29303E;
+    --plugin_web-color_bg_card_hover: #303A52;
+    --plugin_web-color_bg_iap_primary: #FFCE4F;
+    --plugin_web-color_text_iap: #FFF1C6;
+    --plugin_web-color_btn_text_iap: #461702;
+
+    /* Solution */
+    --solution-btn_practice_disable_shadow: #39404C;
+    --solution-solution_sc_bg: #0F131A;
+    --solution-btn_practice_disable: #525966;
+    --solution-solution_sc_focus: #283143;
+    --solution-progress_bar_bg: #3D4B66;
+    --solution-progress_dot_bg: rgba(255, 255, 255, 0.3);
+    --solution-btn_bg_shaow: #484E5B;
+    --solution-btn_bg_success01: #2B481E;
+    --solution-btn_shadow_success01: #9EE37C;
+    --solution-text_success01: #F4F5F6;
+    --solution-text_success02: #00BB13;
+    --solution-text_error01: #F4F5F6;
+    --solution-text_error02: #F36016;
+    --solution-btn_bg_success02: #00BB13;
+    --solution-btn_shadow_success02: #159622;
+    --solution-btn_bg_error01: #7A361E;
+    --solution-btn_shadow_error01: #D65E40;
+    --solution-btn_bg_error02: #FF6726;
+    --solution-btn_shadow_error02: #C3590C;
+    --solution-bg_explain: #171D26;
+    --solution-bg_wrong_card: #363F4E;
+    --solution-bg_result_correct: #0D3415;
+    --solution-bg_result_incorrect: #442806;
+    --solution-text_result_incorrect: #FF9346;
+    --solution-bg_success: #363F4E;
+    --solution-bar_dot_bg: #3D4B66;
+    --solution-bg_follow_up: #050505;
+    --solution-bg_chat: #2C3749;
+    --solution-bg_whiteboard: #050505;
+    --solution-bg_whiteboard_card: #282A2E;
+    --solution-bg_card_menu: #323D52;
+    --solution-bg_steps: #232D3D;
+    --solution-bg_card_steps: #1A212D;
+    --solution-text_summary: #FF8A07;
+    --solution-bg_summary: #1E1811;
+    --solution-divider_summary: rgba(255, 138, 7, 0.2);
+    --solution-text_label: rgba(255, 255, 255, 0.8);
+    --solution-bg_label: #2F3A4B;
+    --solution-test: #FFFFFF;
+
+    /* Table */
+    --table-border: rgba(255, 255, 255, 0.05);
+    --table-header_bg: #333C4D;
+    --table-row_secondary_bg: #283242;
+    --table-row_primary_bg: #242C3B;
+}
