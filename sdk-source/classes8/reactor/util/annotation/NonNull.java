@@ -1,0 +1,18 @@
+package reactor.util.annotation;
+
+import java.lang.annotation.Documented;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import javax.annotation.Nonnull;
+import javax.annotation.meta.TypeQualifierNickname;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes8.dex */
+@Target({ElementType.METHOD, ElementType.PARAMETER, ElementType.FIELD})
+@Nonnull
+@TypeQualifierNickname
+@Documented
+@Retention(RetentionPolicy.RUNTIME)
+public @interface NonNull {
+}

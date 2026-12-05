@@ -1,0 +1,14 @@
+package kotlinx.parcelize;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import kotlin.Metadata;
+import kotlin.RequiresOptIn;
+
+/* JADX INFO: compiled from: Experimental.kt */
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes8.dex */
+@RequiresOptIn(message = "This feature is experimental and requires explicit opt-in")
+@Retention(RetentionPolicy.RUNTIME)
+@Metadata(d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\b\u0087\u0002\u0018\u00002\u00020\u0001B\u0000¨\u0006\u0002"}, d2 = {"Lkotlinx/parcelize/Experimental;", "", "parcelize-runtime"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public @interface Experimental {
+}

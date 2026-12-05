@@ -1,0 +1,55 @@
+package reactor.core.publisher;
+
+import java.util.function.Predicate;
+import reactor.core.CoreSubscriber;
+import reactor.core.Fuseable;
+import reactor.core.Scannable;
+import reactor.util.annotation.Nullable;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes8.dex */
+final class ParallelFilter<T> extends ParallelFlux<T> implements Scannable {
+    public final ParallelFlux<T> a;
+    public final Predicate<? super T> b;
+
+    public ParallelFilter(ParallelFlux<T> parallelFlux, Predicate<? super T> predicate) {
+        this.a = parallelFlux;
+        this.b = predicate;
+    }
+
+    @Override // reactor.core.publisher.ParallelFlux
+    public int parallelism() {
+        return this.a.parallelism();
+    }
+
+    @Override // reactor.core.Scannable
+    @Nullable
+    public Object scanUnsafe(Scannable.Attr attr) {
+        if (attr == Scannable.Attr.PARENT) {
+            return this.a;
+        }
+        if (attr == Scannable.Attr.PREFETCH) {
+            return Integer.valueOf(getPrefetch());
+        }
+        if (attr == Scannable.Attr.RUN_STYLE) {
+            return Scannable.Attr.RunStyle.SYNC;
+        }
+        return null;
+    }
+
+    @Override // reactor.core.publisher.ParallelFlux
+    public void subscribe(CoreSubscriber<? super T>[] coreSubscriberArr) {
+        if (validate(coreSubscriberArr)) {
+            int length = coreSubscriberArr.length;
+            CoreSubscriber<? super T>[] coreSubscriberArr2 = new CoreSubscriber[length];
+            boolean z = coreSubscriberArr[0] instanceof Fuseable.ConditionalSubscriber;
+            for (int i = 0; i < length; i++) {
+                if (z) {
+                    coreSubscriberArr2[i] = new FluxFilter.FilterConditionalSubscriber((Fuseable.ConditionalSubscriber) coreSubscriberArr[i], this.b);
+                } else {
+                    coreSubscriberArr2[i] = new FluxFilter.FilterSubscriber(coreSubscriberArr[i], this.b);
+                }
+            }
+            this.a.subscribe(coreSubscriberArr2);
+        }
+    }
+}

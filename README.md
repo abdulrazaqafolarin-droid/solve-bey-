@@ -198,7 +198,7 @@ Each subfolder holds the JADX `sources/` tree for one original dex file. The cla
 | `sdk-source/classes4/` | `classes4.dex` | Google Play services/ads (`com.google.android`), Mintegral (`com.mbridge`) |
 | `sdk-source/classes5/` | `classes5.dex` | gRPC/protobuf stack (`com.google.protobuf`, `api`, `rpc`, `longrunning`…), Gson, Firebase, ZXing, geo/cloud, XXPermissions + ShapeView (`com.hjq`) |
 | `sdk-source/classes7/` | `classes7.dex` | Qonversion billing, Vungle, Unity Ads, TikTok SDK, Tencent, Mintegral, Microsoft Cognitive Services (Azure Speech), Dagger, Firebase, BlurView (`eightbitlab`), CloudX (`io.cloudx`), Pangle SSDK (`com.pgl`), Squareup, Tapadoo, Yalantis, YanZhenjie |
-| `sdk-source/classes8/` | `classes8.dex` | Remaining support libraries and obfuscated SDK code (see folder) |
+| `sdk-source/classes8/` | `classes8.dex` | Networking & reactive support: OkHttp3, Okio, Retrofit2, Reactor (+reactor-netty), kotlinx coroutines/android/parcelize, TensorFlow Java API (`org.tensorflow`), SLF4J, JetBrains annotations, AutoSize (`me.jessyan`), AutoFitTextView (`me.grantland`), Luban (`top.zibin`), LoadingIndicator (`net.lucode`) |
 
 **How to use:** `rg -n "class InMobiInterstitial" sdk-source/`; follow imports from first-party code into these trees to understand SDK contracts. `resources/app_classes.txt` lists every class across all DEX files (including obfuscated single-letter packages).
 

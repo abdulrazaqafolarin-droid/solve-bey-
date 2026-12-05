@@ -1,0 +1,18 @@
+package kotlin.reflect.jvm.internal.impl.load.java.structure;
+
+import java.util.Collection;
+import kotlin.reflect.jvm.internal.impl.name.FqName;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: compiled from: javaElements.kt */
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes8.dex */
+public interface JavaAnnotationOwner extends JavaElement {
+    @Nullable
+    JavaAnnotation findAnnotation(@NotNull FqName fqName);
+
+    @NotNull
+    Collection<JavaAnnotation> getAnnotations();
+
+    boolean isDeprecatedInJavaDoc();
+}
