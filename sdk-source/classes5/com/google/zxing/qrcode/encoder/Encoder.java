@@ -1,0 +1,503 @@
+package com.google.zxing.qrcode.encoder;
+
+import com.google.common.primitives.UnsignedBytes;
+import com.google.firebase.perf.util.Constants;
+import com.google.protobuf.Reader;
+import com.google.zxing.EncodeHintType;
+import com.google.zxing.WriterException;
+import com.google.zxing.common.BitArray;
+import com.google.zxing.common.CharacterSetECI;
+import com.google.zxing.common.StringUtils;
+import com.google.zxing.common.reedsolomon.GenericGF;
+import com.google.zxing.common.reedsolomon.ReedSolomonEncoder;
+import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel;
+import com.google.zxing.qrcode.decoder.Mode;
+import com.google.zxing.qrcode.decoder.Version;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
+import java.nio.charset.UnsupportedCharsetException;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Map;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes5.dex */
+public final class Encoder {
+    public static final int[] a = {-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 36, -1, -1, -1, 37, 38, -1, -1, -1, -1, 39, 40, -1, 41, 42, 43, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 44, -1, -1, -1, -1, -1, -1, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, -1, -1, -1, -1, -1};
+    public static final Charset b = StandardCharsets.ISO_8859_1;
+
+    /* JADX INFO: renamed from: com.google.zxing.qrcode.encoder.Encoder$1, reason: invalid class name */
+    public static /* synthetic */ class AnonymousClass1 {
+        public static final /* synthetic */ int[] a;
+
+        static {
+            int[] iArr = new int[Mode.values().length];
+            a = iArr;
+            try {
+                iArr[Mode.NUMERIC.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                a[Mode.ALPHANUMERIC.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                a[Mode.BYTE.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            try {
+                a[Mode.KANJI.ordinal()] = 4;
+            } catch (NoSuchFieldError unused4) {
+            }
+        }
+    }
+
+    public static void a(String str, BitArray bitArray, Charset charset) {
+        for (byte b2 : str.getBytes(charset)) {
+            bitArray.appendBits(b2, 8);
+        }
+    }
+
+    public static void b(CharSequence charSequence, BitArray bitArray) throws WriterException {
+        int length = charSequence.length();
+        int i = 0;
+        while (i < length) {
+            int iO = o(charSequence.charAt(i));
+            if (iO == -1) {
+                throw new WriterException();
+            }
+            int i2 = i + 1;
+            if (i2 < length) {
+                int iO2 = o(charSequence.charAt(i2));
+                if (iO2 == -1) {
+                    throw new WriterException();
+                }
+                bitArray.appendBits((iO * 45) + iO2, 11);
+                i += 2;
+            } else {
+                bitArray.appendBits(iO, 6);
+                i = i2;
+            }
+        }
+    }
+
+    public static void c(String str, Mode mode, BitArray bitArray, Charset charset) throws WriterException {
+        int i = AnonymousClass1.a[mode.ordinal()];
+        if (i == 1) {
+            h(str, bitArray);
+            return;
+        }
+        if (i == 2) {
+            b(str, bitArray);
+            return;
+        }
+        if (i == 3) {
+            a(str, bitArray, charset);
+        } else {
+            if (i == 4) {
+                e(str, bitArray);
+                return;
+            }
+            throw new WriterException("Invalid mode: " + mode);
+        }
+    }
+
+    public static Mode chooseMode(String str) {
+        return l(str, null);
+    }
+
+    public static void d(CharacterSetECI characterSetECI, BitArray bitArray) {
+        bitArray.appendBits(Mode.ECI.getBits(), 4);
+        bitArray.appendBits(characterSetECI.getValue(), 8);
+    }
+
+    public static void e(String str, BitArray bitArray) throws WriterException {
+        int i;
+        Charset charset = StringUtils.SHIFT_JIS_CHARSET;
+        if (charset == null) {
+            throw new WriterException("SJIS Charset not supported on this platform");
+        }
+        byte[] bytes = str.getBytes(charset);
+        if (bytes.length % 2 != 0) {
+            throw new WriterException("Kanji byte size not even");
+        }
+        int length = bytes.length - 1;
+        for (int i2 = 0; i2 < length; i2 += 2) {
+            int i3 = ((bytes[i2] & UnsignedBytes.MAX_VALUE) << 8) | (bytes[i2 + 1] & UnsignedBytes.MAX_VALUE);
+            int i4 = 33088;
+            if (i3 >= 33088 && i3 <= 40956) {
+                i = i3 - i4;
+            } else if (i3 < 57408 || i3 > 60351) {
+                i = -1;
+            } else {
+                i4 = 49472;
+                i = i3 - i4;
+            }
+            if (i == -1) {
+                throw new WriterException("Invalid byte sequence");
+            }
+            bitArray.appendBits(((i >> 8) * 192) + (i & Constants.MAX_HOST_LENGTH), 13);
+        }
+    }
+
+    public static QRCode encode(String str, ErrorCorrectionLevel errorCorrectionLevel) throws WriterException {
+        return encode(str, errorCorrectionLevel, null);
+    }
+
+    public static void f(int i, Version version, Mode mode, BitArray bitArray) throws WriterException {
+        int characterCountBits = mode.getCharacterCountBits(version);
+        int i2 = 1 << characterCountBits;
+        if (i < i2) {
+            bitArray.appendBits(i, characterCountBits);
+            return;
+        }
+        throw new WriterException(i + " is bigger than " + (i2 - 1));
+    }
+
+    public static void g(Mode mode, BitArray bitArray) {
+        bitArray.appendBits(mode.getBits(), 4);
+    }
+
+    public static void h(CharSequence charSequence, BitArray bitArray) {
+        int length = charSequence.length();
+        int i = 0;
+        while (i < length) {
+            int iCharAt = charSequence.charAt(i) - '0';
+            int i2 = i + 2;
+            if (i2 < length) {
+                bitArray.appendBits((iCharAt * 100) + ((charSequence.charAt(i + 1) - '0') * 10) + (charSequence.charAt(i2) - '0'), 10);
+                i += 3;
+            } else {
+                i++;
+                if (i < length) {
+                    bitArray.appendBits((iCharAt * 10) + (charSequence.charAt(i) - '0'), 7);
+                    i = i2;
+                } else {
+                    bitArray.appendBits(iCharAt, 4);
+                }
+            }
+        }
+    }
+
+    public static int i(Mode mode, BitArray bitArray, BitArray bitArray2, Version version) {
+        return bitArray.getSize() + mode.getCharacterCountBits(version) + bitArray2.getSize();
+    }
+
+    public static int j(ByteMatrix byteMatrix) {
+        return MaskUtil.a(byteMatrix) + MaskUtil.c(byteMatrix) + MaskUtil.d(byteMatrix) + MaskUtil.e(byteMatrix);
+    }
+
+    public static int k(BitArray bitArray, ErrorCorrectionLevel errorCorrectionLevel, Version version, ByteMatrix byteMatrix) throws WriterException {
+        int i = Reader.READ_DONE;
+        int i2 = -1;
+        for (int i3 = 0; i3 < 8; i3++) {
+            MatrixUtil.a(bitArray, errorCorrectionLevel, version, i3, byteMatrix);
+            int iJ = j(byteMatrix);
+            if (iJ < i) {
+                i2 = i3;
+                i = iJ;
+            }
+        }
+        return i2;
+    }
+
+    public static Mode l(String str, Charset charset) {
+        Charset charset2 = StringUtils.SHIFT_JIS_CHARSET;
+        if (charset2 != null && charset2.equals(charset) && r(str)) {
+            return Mode.KANJI;
+        }
+        boolean z = false;
+        boolean z2 = false;
+        for (int i = 0; i < str.length(); i++) {
+            char cCharAt = str.charAt(i);
+            if (cCharAt >= '0' && cCharAt <= '9') {
+                z2 = true;
+            } else {
+                if (o(cCharAt) == -1) {
+                    return Mode.BYTE;
+                }
+                z = true;
+            }
+        }
+        if (z) {
+            return Mode.ALPHANUMERIC;
+        }
+        return z2 ? Mode.NUMERIC : Mode.BYTE;
+    }
+
+    public static Version m(int i, ErrorCorrectionLevel errorCorrectionLevel) throws WriterException {
+        for (int i2 = 1; i2 <= 40; i2++) {
+            Version versionForNumber = Version.getVersionForNumber(i2);
+            if (u(i, versionForNumber, errorCorrectionLevel)) {
+                return versionForNumber;
+            }
+        }
+        throw new WriterException("Data too big");
+    }
+
+    public static byte[] n(byte[] bArr, int i) {
+        int length = bArr.length;
+        int[] iArr = new int[length + i];
+        for (int i2 = 0; i2 < length; i2++) {
+            iArr[i2] = bArr[i2] & UnsignedBytes.MAX_VALUE;
+        }
+        new ReedSolomonEncoder(GenericGF.QR_CODE_FIELD_256).encode(iArr, i);
+        byte[] bArr2 = new byte[i];
+        for (int i3 = 0; i3 < i; i3++) {
+            bArr2[i3] = (byte) iArr[length + i3];
+        }
+        return bArr2;
+    }
+
+    public static int o(int i) {
+        int[] iArr = a;
+        if (i < iArr.length) {
+            return iArr[i];
+        }
+        return -1;
+    }
+
+    public static void p(int i, int i2, int i3, int i4, int[] iArr, int[] iArr2) throws WriterException {
+        if (i4 >= i3) {
+            throw new WriterException("Block ID too large");
+        }
+        int i5 = i % i3;
+        int i6 = i3 - i5;
+        int i7 = i / i3;
+        int i8 = i7 + 1;
+        int i9 = i2 / i3;
+        int i10 = i9 + 1;
+        int i11 = i7 - i9;
+        int i12 = i8 - i10;
+        if (i11 != i12) {
+            throw new WriterException("EC bytes mismatch");
+        }
+        if (i3 != i6 + i5) {
+            throw new WriterException("RS blocks mismatch");
+        }
+        if (i != ((i9 + i11) * i6) + ((i10 + i12) * i5)) {
+            throw new WriterException("Total bytes mismatch");
+        }
+        if (i4 < i6) {
+            iArr[0] = i9;
+            iArr2[0] = i11;
+        } else {
+            iArr[0] = i10;
+            iArr2[0] = i12;
+        }
+    }
+
+    public static BitArray q(BitArray bitArray, int i, int i2, int i3) throws WriterException {
+        if (bitArray.getSizeInBytes() != i2) {
+            throw new WriterException("Number of bits and data bytes does not match");
+        }
+        ArrayList arrayList = new ArrayList(i3);
+        int i4 = 0;
+        int iMax = 0;
+        int iMax2 = 0;
+        for (int i5 = 0; i5 < i3; i5++) {
+            int[] iArr = new int[1];
+            int[] iArr2 = new int[1];
+            p(i, i2, i3, i5, iArr, iArr2);
+            int i6 = iArr[0];
+            byte[] bArr = new byte[i6];
+            bitArray.toBytes(i4 * 8, bArr, 0, i6);
+            byte[] bArrN = n(bArr, iArr2[0]);
+            arrayList.add(new BlockPair(bArr, bArrN));
+            iMax = Math.max(iMax, i6);
+            iMax2 = Math.max(iMax2, bArrN.length);
+            i4 += iArr[0];
+        }
+        if (i2 != i4) {
+            throw new WriterException("Data bytes does not match offset");
+        }
+        BitArray bitArray2 = new BitArray();
+        for (int i7 = 0; i7 < iMax; i7++) {
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                byte[] bArrA = ((BlockPair) it.next()).a();
+                if (i7 < bArrA.length) {
+                    bitArray2.appendBits(bArrA[i7], 8);
+                }
+            }
+        }
+        for (int i8 = 0; i8 < iMax2; i8++) {
+            Iterator it2 = arrayList.iterator();
+            while (it2.hasNext()) {
+                byte[] bArrB = ((BlockPair) it2.next()).b();
+                if (i8 < bArrB.length) {
+                    bitArray2.appendBits(bArrB[i8], 8);
+                }
+            }
+        }
+        if (i == bitArray2.getSizeInBytes()) {
+            return bitArray2;
+        }
+        throw new WriterException("Interleaving error: " + i + " and " + bitArray2.getSizeInBytes() + " differ.");
+    }
+
+    public static boolean r(String str) {
+        byte[] bytes = str.getBytes(StringUtils.SHIFT_JIS_CHARSET);
+        int length = bytes.length;
+        if (length % 2 != 0) {
+            return false;
+        }
+        for (int i = 0; i < length; i += 2) {
+            int i2 = bytes[i] & UnsignedBytes.MAX_VALUE;
+            if ((i2 < 129 || i2 > 159) && (i2 < 224 || i2 > 235)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public static Version s(ErrorCorrectionLevel errorCorrectionLevel, Mode mode, BitArray bitArray, BitArray bitArray2) throws WriterException {
+        return m(i(mode, bitArray, bitArray2, m(i(mode, bitArray, bitArray2, Version.getVersionForNumber(1)), errorCorrectionLevel)), errorCorrectionLevel);
+    }
+
+    public static void t(int i, BitArray bitArray) throws WriterException {
+        int i2 = i * 8;
+        if (bitArray.getSize() > i2) {
+            throw new WriterException("data bits cannot fit in the QR Code" + bitArray.getSize() + " > " + i2);
+        }
+        for (int i3 = 0; i3 < 4 && bitArray.getSize() < i2; i3++) {
+            bitArray.appendBit(false);
+        }
+        int size = bitArray.getSize() & 7;
+        if (size > 0) {
+            while (size < 8) {
+                bitArray.appendBit(false);
+                size++;
+            }
+        }
+        int sizeInBytes = i - bitArray.getSizeInBytes();
+        for (int i4 = 0; i4 < sizeInBytes; i4++) {
+            bitArray.appendBits((i4 & 1) == 0 ? 236 : 17, 8);
+        }
+        if (bitArray.getSize() != i2) {
+            throw new WriterException("Bits size does not equal capacity");
+        }
+    }
+
+    public static boolean u(int i, Version version, ErrorCorrectionLevel errorCorrectionLevel) {
+        return version.getTotalCodewords() - version.getECBlocksForLevel(errorCorrectionLevel).getTotalECCodewords() >= (i + 7) / 8;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:16:0x0037  */
+    /* JADX WARN: Code duplicated, block: B:46:0x00cc  */
+    /* JADX WARN: Code duplicated, block: B:59:0x013d  */
+    /* JADX WARN: Code duplicated, block: B:9:0x001c  */
+    public static QRCode encode(String str, ErrorCorrectionLevel errorCorrectionLevel, Map<EncodeHintType, ?> map) throws WriterException {
+        boolean z;
+        boolean z2;
+        Version versionS;
+        Mode mode;
+        Version versionE;
+        BitArray bitArray;
+        CharacterSetECI characterSetECI;
+        int iK;
+        boolean z3 = false;
+        if (map != null) {
+            EncodeHintType encodeHintType = EncodeHintType.GS1_FORMAT;
+            if (map.containsKey(encodeHintType) && Boolean.parseBoolean(map.get(encodeHintType).toString())) {
+                z = true;
+            } else {
+                z = false;
+            }
+        } else {
+            z = false;
+        }
+        if (map != null) {
+            EncodeHintType encodeHintType2 = EncodeHintType.QR_COMPACT;
+            if (map.containsKey(encodeHintType2) && Boolean.parseBoolean(map.get(encodeHintType2).toString())) {
+                z2 = true;
+            } else {
+                z2 = false;
+            }
+        } else {
+            z2 = false;
+        }
+        Charset charsetForName = b;
+        if (map != null && map.containsKey(EncodeHintType.CHARACTER_SET)) {
+            z3 = true;
+        }
+        if (z3) {
+            try {
+                charsetForName = Charset.forName(map.get(EncodeHintType.CHARACTER_SET).toString());
+            } catch (UnsupportedCharsetException unused) {
+            }
+        }
+        if (z2) {
+            mode = Mode.BYTE;
+            if (charsetForName.equals(b)) {
+                charsetForName = null;
+            }
+            MinimalEncoder.ResultList resultListI = MinimalEncoder.i(str, null, charsetForName, z, errorCorrectionLevel);
+            bitArray = new BitArray();
+            resultListI.b(bitArray);
+            versionE = resultListI.e();
+        } else {
+            Mode modeL = l(str, charsetForName);
+            BitArray bitArray2 = new BitArray();
+            Mode mode2 = Mode.BYTE;
+            if (modeL == mode2 && z3 && (characterSetECI = CharacterSetECI.getCharacterSetECI(charsetForName)) != null) {
+                d(characterSetECI, bitArray2);
+            }
+            if (z) {
+                g(Mode.FNC1_FIRST_POSITION, bitArray2);
+            }
+            g(modeL, bitArray2);
+            BitArray bitArray3 = new BitArray();
+            c(str, modeL, bitArray3, charsetForName);
+            if (map != null) {
+                EncodeHintType encodeHintType3 = EncodeHintType.QR_VERSION;
+                if (map.containsKey(encodeHintType3)) {
+                    versionS = Version.getVersionForNumber(Integer.parseInt(map.get(encodeHintType3).toString()));
+                    if (!u(i(modeL, bitArray2, bitArray3, versionS), versionS, errorCorrectionLevel)) {
+                        throw new WriterException("Data too big for requested version");
+                    }
+                } else {
+                    versionS = s(errorCorrectionLevel, modeL, bitArray2, bitArray3);
+                }
+            } else {
+                versionS = s(errorCorrectionLevel, modeL, bitArray2, bitArray3);
+            }
+            BitArray bitArray4 = new BitArray();
+            bitArray4.appendBitArray(bitArray2);
+            f(modeL == mode2 ? bitArray3.getSizeInBytes() : str.length(), versionS, modeL, bitArray4);
+            bitArray4.appendBitArray(bitArray3);
+            mode = modeL;
+            versionE = versionS;
+            bitArray = bitArray4;
+        }
+        Version.ECBlocks eCBlocksForLevel = versionE.getECBlocksForLevel(errorCorrectionLevel);
+        int totalCodewords = versionE.getTotalCodewords() - eCBlocksForLevel.getTotalECCodewords();
+        t(totalCodewords, bitArray);
+        BitArray bitArrayQ = q(bitArray, versionE.getTotalCodewords(), totalCodewords, eCBlocksForLevel.getNumBlocks());
+        QRCode qRCode = new QRCode();
+        qRCode.setECLevel(errorCorrectionLevel);
+        qRCode.setMode(mode);
+        qRCode.setVersion(versionE);
+        int dimensionForVersion = versionE.getDimensionForVersion();
+        ByteMatrix byteMatrix = new ByteMatrix(dimensionForVersion, dimensionForVersion);
+        if (map != null) {
+            EncodeHintType encodeHintType4 = EncodeHintType.QR_MASK_PATTERN;
+            if (map.containsKey(encodeHintType4)) {
+                iK = Integer.parseInt(map.get(encodeHintType4).toString());
+                if (!QRCode.isValidMaskPattern(iK)) {
+                    iK = -1;
+                }
+            } else {
+                iK = -1;
+            }
+        } else {
+            iK = -1;
+        }
+        if (iK == -1) {
+            iK = k(bitArrayQ, errorCorrectionLevel, versionE, byteMatrix);
+        }
+        qRCode.setMaskPattern(iK);
+        MatrixUtil.a(bitArrayQ, errorCorrectionLevel, versionE, iK, byteMatrix);
+        qRCode.setMatrix(byteMatrix);
+        return qRCode;
+    }
+}
