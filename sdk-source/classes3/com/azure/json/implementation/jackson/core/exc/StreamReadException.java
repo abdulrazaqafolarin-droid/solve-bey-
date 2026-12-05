@@ -1,0 +1,67 @@
+package com.azure.json.implementation.jackson.core.exc;
+
+import com.azure.json.implementation.jackson.core.JsonLocation;
+import com.azure.json.implementation.jackson.core.JsonParser;
+import com.azure.json.implementation.jackson.core.JsonProcessingException;
+import com.azure.json.implementation.jackson.core.util.RequestPayload;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes3.dex */
+public abstract class StreamReadException extends JsonProcessingException {
+    static final long serialVersionUID = 2;
+    protected transient JsonParser _processor;
+    protected RequestPayload _requestPayload;
+
+    public StreamReadException(JsonParser jsonParser, String str) {
+        super(str, jsonParser == null ? null : jsonParser.getCurrentLocation());
+        this._processor = jsonParser;
+    }
+
+    @Override // com.azure.json.implementation.jackson.core.JsonProcessingException, java.lang.Throwable
+    public String getMessage() {
+        String message = super.getMessage();
+        if (this._requestPayload == null) {
+            return message;
+        }
+        return message + "\nRequest payload : " + this._requestPayload.toString();
+    }
+
+    public RequestPayload getRequestPayload() {
+        return this._requestPayload;
+    }
+
+    public String getRequestPayloadAsString() {
+        RequestPayload requestPayload = this._requestPayload;
+        if (requestPayload != null) {
+            return requestPayload.toString();
+        }
+        return null;
+    }
+
+    public abstract StreamReadException withParser(JsonParser jsonParser);
+
+    public abstract StreamReadException withRequestPayload(RequestPayload requestPayload);
+
+    @Override // com.azure.json.implementation.jackson.core.JsonProcessingException, com.azure.json.implementation.jackson.core.JacksonException
+    public JsonParser getProcessor() {
+        return this._processor;
+    }
+
+    public StreamReadException(JsonParser jsonParser, String str, Throwable th) {
+        super(str, jsonParser == null ? null : jsonParser.getCurrentLocation(), th);
+        this._processor = jsonParser;
+    }
+
+    public StreamReadException(JsonParser jsonParser, String str, JsonLocation jsonLocation) {
+        super(str, jsonLocation, null);
+        this._processor = jsonParser;
+    }
+
+    public StreamReadException(JsonParser jsonParser, String str, JsonLocation jsonLocation, Throwable th) {
+        super(str, jsonLocation, th);
+        this._processor = jsonParser;
+    }
+
+    public StreamReadException(String str, JsonLocation jsonLocation, Throwable th) {
+        super(str, jsonLocation, th);
+    }
+}

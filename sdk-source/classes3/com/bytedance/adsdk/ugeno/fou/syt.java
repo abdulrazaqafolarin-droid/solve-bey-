@@ -1,0 +1,8 @@
+package com.bytedance.adsdk.ugeno.fou;
+
+import java.util.List;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes3.dex */
+public interface syt {
+    List<rjo> kq();
+}
