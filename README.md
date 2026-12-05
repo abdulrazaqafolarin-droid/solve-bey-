@@ -31,8 +31,13 @@ This repository is an **independent reverse-engineering study** of a publicly di
 | [`app-assets/h5/`](app-assets/h5/) | App-authored H5 code: `design-tokens.css` (full light+dark token system), `exam-prep.html` + `study-set.html` (bundled H5 apps), `mathpix/bundle.js` |
 | [`app-assets/lottie/`](app-assets/lottie/) | All 11 Lottie animation source JSONs |
 | [`app-assets/bridge/`](app-assets/bridge/) | JS bridge shim + demo page (iOS-compatible `webkit.messageHandlers` contract) |
+| [`app-assets/character/`](app-assets/character/) | **Every "Solvi" mascot asset** — mascot mark, wordmark, 3 push-banner states, History retry, H5 deck avatar, "Meet Solvi" onboarding hero |
+| [`app-assets/tflite/`](app-assets/tflite/) | The two on-device TFLite models (`full_page_float16` question detector, `single_float32` crop detector) |
+| [`app-assets/fonts-native/`](app-assets/fonts-native/) + [`h5-fonts/`](app-assets/h5-fonts/) | Native font set + the H5 typefaces (Inter, Poppins, Raleway, Kanit) |
+| [`app-assets/h5-images/`](app-assets/h5-images/) | All 176 H5 UI images: study-set art, flashcard, quiz and celebration illustrations |
 | [`app-assets/qonversion_android_fallbacks.json`](app-assets/qonversion_android_fallbacks.json) | Subscription product catalog (Solvely Plus monthly/quarterly/annual) |
 | [`resources/`](resources/) | Decoded AndroidManifest.xml, full string-resource catalog (26,949 entries), class inventory |
+| [`sdk-source/`](sdk-source/) | Decompiled **third-party SDK** bytecode from the remaining 7 DEX files (AndroidX, Firebase, ExoPlayer, InMobi, AppLovin, Pangle, JPush, Mintegral…) — one directory per DEX, kept for completeness |
 | [`evidence/`](evidence/) | Analysis working state & methodology |
 
 ## Documentation index
@@ -48,10 +53,11 @@ This repository is an **independent reverse-engineering study** of a publicly di
 9. [API reference (`api.justsolvely.com`)](docs/09-api-reference.md)
 10. [UI/UX design philosophy](docs/10-ux-philosophy.md)
 11. [Component library](docs/11-component-library.md)
+12. [**"Solvi" — the mascot character, complete study**](docs/12-mascot-solvi.md) — every asset, behavioral appearance, animation tie-in and design logic
 
 ## Methodology
 
-- **Decompilation**: JADX (bundled engine of the REA toolchain) on the app-owned DEX (`classes6.dex`, 4,902 classes)
+- **Decompilation**: JADX (bundled engine of the REA toolchain) on all 8 DEX files — app-owned code in `classes6.dex` (4,902 classes) and third-party SDK code in the other seven (archived under `sdk-source/`)
 - **Manifest**: AXML-decoded (androguard)
 - **Resources**: ARSC string tables extracted (26,949 entries × 18 locales)
 - **Assets**: APK ZIP inventory + direct analysis (Lottie JSON metadata, TFLite tensor shapes, H5 bundles)
