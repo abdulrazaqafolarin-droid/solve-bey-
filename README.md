@@ -190,15 +190,15 @@ Decompiled with JADX from the app-owned DEX (`classes6.dex`, 4,902 classes). Pac
 
 Each subfolder holds the JADX `sources/` tree for one original dex file. The classes are the *same names you'll meet as imports* in `decompiled-source/`, so use these folders to resolve third-party behaviour and versions.
 
-| Folder | Original DEX | Representative contents |
+| Folder | Original DEX | Representative contents (observed top-level packages) |
 |---|---|---|
-| `sdk-source/classes/` | `classes.dex` | Kotlin stdlib/coroutines, OkHttp3, AndroidX core/appcompat/fragment/compose runtime, ConstraintLayout/MotionLayout, DataStore, CameraX, multidex |
-| `sdk-source/classes2/` | `classes2.dex` | ExoPlayer/Media3, InMobi, IAB OMID, AppLovin's shadowed OkHttp, LiveEventBus, LoadSir, kunminx, RoundedImageView, mbridge player-common |
-| `sdk-source/classes3/` | `classes3.dex` | Google Play Services, Firebase components, ads mediation glue |
-| `sdk-source/classes4/` | `classes4.dex` | Google Play/ads (GMS ads), Firebase analytics/messaging, Kotlin coroutines extras, OkHttp variants |
-| `sdk-source/classes5/` | `classes5.dex` | Pangle (CSJ), Mintegral, Vungle, AppLovin, analytics SDKs |
-| `sdk-source/classes7/` | `classes7.dex` | Additional ad/analytics/utility SDKs (see folder) |
-| `sdk-source/classes8/` | `classes8.dex` | Additional SDKs / JPush-related integrations (see folder) |
+| `sdk-source/classes/` | `classes.dex` | AndroidX (appcompat, fragment, compose runtime, constraintlayout, camera, media3/ExoPlayer, datastore, room, work, webkit…), Kotlin stdlib/coroutines, Azure JSON, Google Play core, Bugtags (`ai.solvely.bugtags`) |
+| `sdk-source/classes2/` | `classes2.dex` | Adjust, AppLovin, Airbnb Lottie, Afollestad dialogs, Alibaba ARouter, Tencent Bugly (`com.apm.insight`), Google Play Billing + Install Referrer, Azure core, JPush (`cn.jiguang`, `cn.jcore`), AndroidX media3/room, obfuscated `g/i/j` |
+| `sdk-source/classes3/` | `classes3.dex` | Pangle/ByteDance (`com.bykv`, `com.bytedance`), Mintegral (`com.mbridge`), Facebook SDK, Glide (`com.bumptech`), Jackson (`com.fasterxml`), Blankj AndroidUtilCode, PersistentCookieJar (`com.franmontiel`), Azure, Google ads, Didi DoKit (`com.didichuxing`), obfuscated `l` |
+| `sdk-source/classes4/` | `classes4.dex` | Google Play services/ads (`com.google.android`), Mintegral (`com.mbridge`) |
+| `sdk-source/classes5/` | `classes5.dex` | gRPC/protobuf stack (`com.google.protobuf`, `api`, `rpc`, `longrunning`…), Gson, Firebase, ZXing, geo/cloud, XXPermissions + ShapeView (`com.hjq`) |
+| `sdk-source/classes7/` | `classes7.dex` | Qonversion billing, Vungle, Unity Ads, TikTok SDK, Tencent, Mintegral, Microsoft Cognitive Services (Azure Speech), Dagger, Firebase, BlurView (`eightbitlab`), CloudX (`io.cloudx`), Pangle SSDK (`com.pgl`), Squareup, Tapadoo, Yalantis, YanZhenjie |
+| `sdk-source/classes8/` | `classes8.dex` | Remaining support libraries and obfuscated SDK code (see folder) |
 
 **How to use:** `rg -n "class InMobiInterstitial" sdk-source/`; follow imports from first-party code into these trees to understand SDK contracts. `resources/app_classes.txt` lists every class across all DEX files (including obfuscated single-letter packages).
 
