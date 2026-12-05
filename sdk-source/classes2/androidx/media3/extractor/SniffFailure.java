@@ -1,0 +1,8 @@
+package androidx.media3.extractor;
+
+import androidx.media3.common.util.UnstableApi;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes2.dex */
+@UnstableApi
+public interface SniffFailure {
+}
