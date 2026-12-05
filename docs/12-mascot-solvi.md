@@ -46,7 +46,7 @@
 | `ask_message_loading.json` (1 s) | Lottie | Solvi reading your chat message |
 | `start_shining.json` (0.5 s burst) | Lottie | Solvi's "go" sparkle |
 | `onboarding.json` (4.2 s, 9 layers) | Lottie | Onboarding hero (character-adjacent product tour) |
-| `ob_*.mp4` raw videos (14, dark+light) | Video | Onboarding steps featuring the solving experience (`R.raw.ob_onboarding_snap/aio/aio_writing/aitutor/visual_answer/subject_*`) |
+| `ob_*.mp4` raw videos (14, dark+light) | Video | Onboarding steps featuring the solving experience (`R.raw.ob_onboarding_snap/aio/aio_writing/aitutor/visual_answer/subject_*`) — **all 14 included in `app-assets/character/onboarding-videos/`** |
 
 *(None of the Lottie compositions embed raster images of the character — they are pure vector compositions, so Solvi's Lottie appearances are abstract "thinking" visuals rather than the avatar itself.)*
 
