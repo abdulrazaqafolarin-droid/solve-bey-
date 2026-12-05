@@ -1,0 +1,5 @@
+package com.unity3d.scar.adapter.v2300;
+
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes7.dex */
+public final class R {
+}
