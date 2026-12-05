@@ -1,0 +1,10 @@
+abc_action_bar_embed_tabs | true
+abc_config_actionMenuItemAllCaps | true
+config_materialPreferenceIconSpaceReserved | false
+enable_system_alarm_service_default | false
+enable_system_foreground_service_default | true
+enable_system_job_service_default | true
+isTablet | false
+mtrl_btn_textappearance_all_caps | true
+wel_is_rtl | false
+workmanager_test_configuration | false

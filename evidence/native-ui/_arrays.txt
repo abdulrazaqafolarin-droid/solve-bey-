@@ -1,0 +1,1 @@
+ss_create_purposes | 0x01000001=Exam Prep 0x01000002=Homework or assignments 0x01000003=Understand the material 0x01000004=Memorization 0x01000005=General review 0x01000006=Other / Not sure
