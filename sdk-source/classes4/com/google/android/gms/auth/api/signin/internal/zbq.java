@@ -1,0 +1,41 @@
+package com.google.android.gms.auth.api.signin.internal;
+
+import android.os.Parcel;
+import android.os.RemoteException;
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.location.LocationRequest;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-auth@@21.4.0 */
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes4.dex */
+public abstract class zbq extends com.google.android.gms.internal.p000authapi.zbb implements zbr {
+    public zbq() {
+        super("com.google.android.gms.auth.api.signin.internal.ISignInCallbacks");
+    }
+
+    @Override // com.google.android.gms.internal.p000authapi.zbb
+    public final boolean zba(int i, Parcel parcel, Parcel parcel2, int i2) throws RemoteException {
+        switch (i) {
+            case 101:
+                GoogleSignInAccount googleSignInAccount = (GoogleSignInAccount) com.google.android.gms.internal.p000authapi.zbc.zba(parcel, GoogleSignInAccount.CREATOR);
+                Status status = (Status) com.google.android.gms.internal.p000authapi.zbc.zba(parcel, Status.CREATOR);
+                com.google.android.gms.internal.p000authapi.zbc.zbd(parcel);
+                zbb(googleSignInAccount, status);
+                break;
+            case LocationRequest.PRIORITY_BALANCED_POWER_ACCURACY /* 102 */:
+                Status status2 = (Status) com.google.android.gms.internal.p000authapi.zbc.zba(parcel, Status.CREATOR);
+                com.google.android.gms.internal.p000authapi.zbc.zbd(parcel);
+                zbc(status2);
+                break;
+            case 103:
+                Status status3 = (Status) com.google.android.gms.internal.p000authapi.zbc.zba(parcel, Status.CREATOR);
+                com.google.android.gms.internal.p000authapi.zbc.zbd(parcel);
+                zbd(status3);
+                break;
+            default:
+                return false;
+        }
+        parcel2.writeNoException();
+        return true;
+    }
+}

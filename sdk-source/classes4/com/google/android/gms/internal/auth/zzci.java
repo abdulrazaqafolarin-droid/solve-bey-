@@ -1,0 +1,30 @@
+package com.google.android.gms.internal.auth;
+
+import android.net.Uri;
+import androidx.collection.SimpleArrayMap;
+import com.google.android.gms.ads.RequestConfiguration;
+import javax.annotation.Nullable;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-auth-base@@18.0.10 */
+/* JADX INFO: loaded from: C:\Users\HP\AppData\Local\Temp\opencode\solvely-extract\classes4.dex */
+public final class zzci {
+    private final SimpleArrayMap zza;
+
+    public zzci(SimpleArrayMap simpleArrayMap) {
+        this.zza = simpleArrayMap;
+    }
+
+    @Nullable
+    public final String zza(@Nullable Uri uri, @Nullable String str, @Nullable String str2, String str3) {
+        SimpleArrayMap simpleArrayMap;
+        if (uri != null) {
+            simpleArrayMap = (SimpleArrayMap) this.zza.get(uri.toString());
+        } else {
+            simpleArrayMap = null;
+        }
+        if (simpleArrayMap == null) {
+            return null;
+        }
+        return (String) simpleArrayMap.get(RequestConfiguration.MAX_AD_CONTENT_RATING_UNSPECIFIED.concat(str3));
+    }
+}
