@@ -6,17 +6,13 @@
 
 ---
 
-## ⚠️ Disclaimer & licence boundaries
 
-This repository is an **independent reverse-engineering study** of a publicly distributed APK, produced for **educational and architectural-reference purposes only**. It is **not affiliated with, endorsed by, or connected to Solvely** or its developers. All trademarks, product names, original code and original art belong to their respective owners.
-
-- `decompiled-source/` is decompiled bytecode included **solely as analysis evidence** — do **not** redistribute it as your own work or ship derivative products from it.
-- `sdk-source/` contains decompiled **third-party open-source/commercial SDK** code, archived for completeness and dependency archaeology. The libraries themselves remain under their own licences (Apache-2.0, MIT, commercial terms, etc.).
-- `app-assets/` contains app-authored assets (original art, animation and code). Treat as **reference material**, not as a licence to reuse.
+- `decompiled-source/` is decompiled bytecode 
+- `sdk-source/` contains decompiled reusable upgradable code, archived for completeness and dependency archaeology. 
+- `app-assets/` contains app-authored assets (original art, animation and code). 
 - Facts, measurements, architecture summaries and the written analysis in `docs/` are original work from this study; cite this repo if you build on them.
 
-**What you *can* do:** learn from the architecture, study the flows, benchmark UX patterns, audit an app's SDK surface, train on the structural knowledge, write your own original implementation inspired by the documented decisions. **What you can't do:** copy the code or art into a shipping product, or present the decompiled sources as your own.
-
+**What you *can* do:** learn from the architecture, study the flows, benchmark UX patterns, audit an app's SDK surface, train on the structural knowledge, and reuse , fine tune and upgrade into a far more better code and ui ux tailored to what you are building 
 ---
 
 ## TL;DR for AI agents
@@ -28,7 +24,7 @@ This repository is an **independent reverse-engineering study** of a publicly di
 5. **Assets** in `app-assets/` are the real shipped bytes: H5 bundles, 11 Lottie JSONs, the Solvi mascot set + onboarding videos, 176 H5 images, 8 native fonts, 12 H5 fonts, 2 TFLite models, the JS bridge, and the subscription catalogue.
 6. **Design system facts**: single-activity shell, `panda` package, custom `libbase` MVVM, Room v14, MMKV, in-house WebView bridge (`com.mathsolvenow.web`), TFLite question detection, Mathpix OCR + streaming LLM backend at `api.justsolvely.com`.
 7. **The mascot is "Solvi"** — see `docs/12-mascot-solvi.md` and `app-assets/character/`.
-8. **Nothing is generated at runtime here** — the repo is static evidence. When rebuilding, use the docs as spec and the source as reference; do not compile the decompiled tree as-is (it will not build without reconstructed resources).
+8. **Nothing is generated at runtime here** — the repo is static evidence. When rebuilding, use the docs as spec and the source as reusable , fine tunable and upgrade assets/ code; do not compile the decompiled tree as-is (it will not build without reconstructed resources).
 
 **How to search efficiently:**
 
@@ -181,7 +177,7 @@ Decompiled with JADX from the app-owned DEX (`classes6.dex`, 4,902 classes). Pac
 - JADX variables are `p0`, `p1`, `string2`, `string4`… — rename mentally from context; don't assume semantics from names alone.
 - Lambdas become synthetic classes; use call sites + string resources to identify them.
 - `R.java` is a giant constant map (13,357 lines) — use it to translate `R.string.x` / `R.drawable.x` to names, then `resources/strings_en.txt` / the ARSC dumps for values.
-- Generated code (`DataBinderMapperImpl`, `*_Impl` Room classes, `BR`) is noise unless you study binding/DB behaviour.
+- Generated code (`DataBinderMapperImpl`, `*_Impl` Room classes, `BR`) understand and study binding/DB behaviour.
 - Decompiled text is evidence, not a buildable project — resources, XML layouts and Gradle files are not fully recovered (layouts are compiled binary XML in the APK; `docs/07` + `libbase` reconstruct the design system instead).
 
 ---
@@ -233,7 +229,7 @@ All four are minified/bundled production code; the tokens file is readable and d
 | `onboarding.json` | ~4.2 s, 9 layers | Onboarding hero |
 | `vip_offer.json` | short | Paywall/VIP offer accent |
 
-Lottie JSONs are directly playable (lottie-web / lottie-android / lottie-ios) — reuse as motion references, not wholesale brand art.
+Lottie JSONs are directly playable (lottie-web / lottie-android / lottie-ios) — fine tune to a better motion 
 
 ### 4.3 `app-assets/character/` — the Solvi mascot (23 files)
 
@@ -310,7 +306,7 @@ These are the primary evidence behind `docs/07-design-system.md`. Use them when 
 
 ---
 
-## 7. Task → where to look (routing matrix for agents)
+## 7. Task → where to look (some routing matrix for agents )
 
 | Goal | Start here | Then |
 |---|---|---|
@@ -362,7 +358,7 @@ If you want to build something **inspired by** this study:
 7. **Bridge:** if mixing native + web, use the `webkit_messageHandlers` shim pattern from `app-assets/bridge/`.
 8. **Mascot:** design your own companion; use `docs/12` for the *system* (state-driven small icons, presence in async states, first-person copy).
 
-**Transferable vs proprietary:** architecture patterns, UX flows, state machines, token structures, animation timings and the written analysis are transferable knowledge. The decompiled code, original illustrations, fonts' brand pairing, and Solvely trademarks are not yours to ship.
+**Transferable vs proprietary:** architecture patterns, UX flows, state machines, token structures, animation timings and the written analysis are transferable knowledge. The decompiled code, original illustrations, fonts' brand pairing, and Solvely trademarks can be upgraged and fine tuned  to better ones
 
 ---
 
