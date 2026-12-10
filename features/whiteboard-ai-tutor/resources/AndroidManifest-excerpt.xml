@@ -1,0 +1,46 @@
+<!-- Verbatim excerpts from resources/AndroidManifest.decoded.xml (APK v3.0.6/126) -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="126"
+    android:versionName="3.0.6"
+    android:compileSdkVersion="36"
+    package="com.solvely.photo.math.solver.calculator.ai">
+
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.CAMERA"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-permission android:name="com.solvely.photo.math.solver.calculator.ai.permission.JPUSH_MESSAGE"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+
+  <!-- Whiteboard Tutor / all H5 containers -->
+  <activity
+      android:theme="@7F14007C"
+      android:name="com.mathsolvenow.panda.ui.appweb.AppWebActivity"
+      android:exported="false"
+      android:screenOrientation="1"
+      android:configChanges="0x00000FB0"
+      android:windowSoftInputMode="0x00000010"/>
+
+  <!-- Push reconciliation for native AI Tutor answers -->
+  <service
+      android:name="com.mathsolvenow.panda.app.service.JPushService"
+      android:enabled="true"
+      android:exported="false"
+      android:process=":pushcore">
+    <intent-filter>
+      <action android:name="cn.jiguang.user.service.action"/>
+    </intent-filter>
+  </service>
+
+  <receiver
+      android:name="com.mathsolvenow.panda.app.service.JPushReceiver"
+      android:enabled="true"
+      android:exported="false">
+    <intent-filter>
+      <action android:name="cn.jpush.android.intent.RECEIVER_MESSAGE"/>
+      <category android:name="com.solvely.photo.math.solver.calculator.ai"/>
+    </intent-filter>
+  </receiver>
+</manifest>

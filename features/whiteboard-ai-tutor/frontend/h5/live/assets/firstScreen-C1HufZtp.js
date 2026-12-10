@@ -1,0 +1,1 @@
+let t=!1;function f(e=typeof window>"u"?void 0:window){t||!e||(t=!0,e.dispatchEvent(new e.Event("solvely:first-screen")))}function i(e=4e3,n=typeof window>"u"?void 0:window){return n?new Promise(r=>{typeof n.__afterFirstScreen=="function"?n.__afterFirstScreen(r,e):r()}):Promise.resolve()}export{i as a,f as m};

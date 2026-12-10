@@ -1,0 +1,1 @@
+import{g as e}from"./appWebviewContext-Cr30DWzM.js";function o(){const t=e();return t.isApp&&t.container==="tutor"}function i(){const t=e();return t.isApp&&t.container==="tutor"}export{i as a,o as i};

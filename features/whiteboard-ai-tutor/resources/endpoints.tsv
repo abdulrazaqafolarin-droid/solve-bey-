@@ -1,0 +1,40 @@
+backend	method	path	notes
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions	create session
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/start	start with files
+h5-tutor	GET	https://api-web.solvely.ai/tutor/lookup?questionId=…	find session
+h5-tutor	GET	https://api-web.solvely.ai/tutor/entry-resources?questionId=…	entry files
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}	session snapshot
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions?slimit=20&offset=0	history
+h5-tutor	PATCH	https://api-web.solvely.ai/tutor/api/sessions/{id}	title
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}/messages	messages
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}/diagnostics	ZIP diagnostics
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/lesson-intent	intent
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/lesson-setup/plan	plan
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/lesson-setup/reply	reply
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/topics/{topic}/cover-illustration	cover
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/materials/{material}/topics/retry	retry topics
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}/mock-exam	read
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/mock-exam	create
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/mock-exam/actions	action
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/board/turn-context	turn context
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/pages/{page}/detect	detect illustrations
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/board/images	board image
+h5-tutor	DELETE	https://api-web.solvely.ai/tutor/api/sessions/{id}/board/{object}	delete object
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/materials	upload material
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/materials	append materials
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/material-preparations?retry=1	NDJSON
+h5-tutor	DELETE	https://api-web.solvely.ai/tutor/api/sessions/{id}/material-preparations/{prep}	remove
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/sessions/{id}/pdf-exports	export
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/pdf-footer	footer
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/shares/actions	share
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/shares/summary	share summary
+h5-tutor	POST	https://api-web.solvely.ai/tutor/api/logs	telemetry
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}/assets/{asset}	asset
+h5-tutor	GET	https://api-web.solvely.ai/tutor/api/sessions/{id}/interactive-lessons/{id}	lesson
+h5-tutor	GET	https://api-web.solvely.ai/tutor/tutor/usage	quota
+h5-tutor	WS		wss://api-web.solvely.ai/tutor/ws/tutor/{sessionId}?device_id={uid}&x-solvely-platform=android	tutor socket
+native	POST	https://a-api.justsolvely.com/solveNowServer/question/AITutor/v1.2	chat answer
+native	POST	https://a-api.justsolvely.com/solveNowServer/question/AITutorStatus/v1.0	status sync
+native	POST	https://a-api.justsolvely.com/solveNowServer/question/AITutor/v1.3	chat stream
+native	POST	https://api.justsolvely.com/solveNowServer/tutor/stt	WAV fallback STT
+speech	GET	https://solvely-web-stt-server-android-824859577044.us-west1.run.app/api/v1/stt-token	Azure token

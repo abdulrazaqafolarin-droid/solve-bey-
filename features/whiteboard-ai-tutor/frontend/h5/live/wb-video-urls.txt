@@ -1,0 +1,8 @@
+/whiteboard-tutor/lesson-previews/concepts-made-clear.mp4
+/whiteboard-tutor/lesson-previews/focused-exam-prep.mp4
+/whiteboard-tutor/lesson-previews/guided-problem-solving.mp4
+/whiteboard-tutor/lesson-previews/parent-pay-whiteboard-tutor.mp4
+/whiteboard-tutor/lesson-previews/your-pdf-explained.mp4
+/whiteboard-tutor/solvely-tutor-avatar-idle.mp4
+/whiteboard-tutor/solvely-tutor-avatar-thinking.mp4
+/whiteboard-tutor/solvely-tutor-avatar.mp4

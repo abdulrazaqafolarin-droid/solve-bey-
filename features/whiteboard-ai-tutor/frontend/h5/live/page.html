@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en" class="h-full bg-white">
+  <head>
+    <meta charset="UTF-8" />
+    <script id="ad-onboarding-redirect">
+      // H5 投放 onboarding（WEB-90）：/home?tool=…&ob=1 在主站 JS 下载前跳到轻量页 /start/。
+      // 只有「ob=1 + 认得出 tool + 手机 + 未登录 + 本设备没走完过」才跳；其余情况不做任何事。
+      // 与 src/ad-onboarding/flow.mjs onboardingRedirect() 同一规则，tests/unit/ad-onboarding-redirect.test.mjs 锁定两处一致。
+      (function () {
+        try {
+          var path = location.pathname
+          if (path !== '/home' && path !== '/home/') return
+          var params = new URLSearchParams(location.search)
+          if (params.get('ob') !== '1') return
+          var tools = { solve: 1, solver: 1, tutor: 1, flashcard: 1, flashcards: 1, studySet: 1 }
+          var tool = params.get('tool')
+          if (!(tool && tools.hasOwnProperty(tool))) {
+            var tab = params.get('tab')
+            if (!(tab && tools.hasOwnProperty(tab))) return
+          }
+          var nav = navigator
+          var ua = String(nav.userAgent || '')
+          // 只认手机（iPad、Android 平板和桌面一样直接进 home），与 src/ad-onboarding/flow.mjs isMobileNavigator 一致
+          var mobile = !/ipad/i.test(ua) && ((nav.userAgentData && nav.userAgentData.mobile === true) ||
+            /iphone|ipod/i.test(ua) ||
+            (/android/i.test(ua) && /mobile/i.test(ua)))
+          if (!mobile) return
+          if (localStorage.getItem('solvelyWebT')) return
+          if (localStorage.getItem('solvely.ad-onboarding.completed.v1')) return
+          location.replace('/start/?' + params.toString())
+        } catch (e) {}
+      })()
+    </script>
+    <script>
+      // Consume bank return parameters before analytics or third-party scripts see the URL.
+      if (/^\/payments\/adyen\/card\/?$/.test(location.pathname)) {
+        const policy = document.createElement('meta')
+        policy.name = 'referrer'
+        policy.content = 'no-referrer'
+        document.head.appendChild(policy)
+        const params = new URLSearchParams(location.search)
+        const clean = new URLSearchParams()
+        for (const key of ['checkoutId', 'invoiceId']) {
+          if (params.has(key)) clean.set(key, params.get(key))
+        }
+        if (params.has('redirectResult') || params.has('sessionId') || params.has('state')) {
+          window.__adyenCardReturn = Object.fromEntries(
+            ['checkoutId', 'sessionId', 'state', 'redirectResult'].map(key => [key, params.get(key)])
+          )
+        }
+        history.replaceState(history.state, '', location.pathname + (clean.size ? '?' + clean : ''))
+      }
+    </script>
+    <!-- 首屏沿用主站语义色；在主脚本下载、账号换票之前就完成 App 背景与安全区初始化。 -->
+    <style>
+      html[data-app-ui-theme], html[data-app-ui-theme] body, html[data-app-ui-theme] #app {
+        background-color: var(--dt-product-background-color-bg-primary);
+      }
+      html[data-app-ui-theme="dark"] { color-scheme: dark; }
+      html[data-app-ui-theme="light"] { color-scheme: light; }
+    </style>
+    <script id="app-webview-appearance">
+      // URL 只提供 App 展示快照；身份仍由原生注入。旧 iOS 无顶部归属时继续使用 CSS env。
+      (function () {
+        var params = new URLSearchParams(location.search)
+        var root = document.documentElement
+        var currentTop
+        function syncAppearance(event) {
+          var data = window.__SOLVELY_APP_DATA__
+          var valid = data && !Array.isArray(data) && (data.env === 'android-webview' || data.env === 'ios-webview')
+          var app = valid || params.get('app_container') === 'android_app' || params.get('app_container') === 'ios_app'
+          if (!app) return
+          var theme = valid && (data.uiTheme === 'dark' || data.uiTheme === 'light') ? data.uiTheme : params.get('uiTheme')
+          if (theme === 'dark' || theme === 'light') {
+            root.dataset.appUiTheme = theme
+            root.classList.toggle('dark', theme === 'dark')
+            root.classList.toggle('s-theme--dark', theme === 'dark')
+          }
+          var owner = valid && (data.topInsetOwner === 'web' || data.topInsetOwner === 'native')
+            ? data.topInsetOwner : params.get('topInsetOwner')
+          if (owner !== 'web' && owner !== 'native') return
+          root.dataset.appTopInsetOwner = owner
+          // 有效的新事件取代首屏快照，包括旋转后的缩小及归零；不能永远与旧 URL 取最大。
+          var top = event && event.type === 'solvely:safe-area-changed' ? event.detail && event.detail.top : null
+          if (event && event.type === 'solvely:theme-change' && typeof currentTop === 'number') top = currentTop
+          if (typeof top !== 'number' || !Number.isFinite(top) || top < 0) top = valid && data.safeAreaInsets && data.safeAreaInsets.top
+          if (typeof top !== 'number' || !Number.isFinite(top) || top < 0) top = Number(params.get('safeAreaTop'))
+          if (!Number.isFinite(top) || top < 0) top = 0
+          currentTop = top
+          root.style.setProperty('--app-safe-area-top', owner === 'native' ? '0px' : 'max(' + top + 'px, env(safe-area-inset-top, 0px))')
+        }
+        syncAppearance()
+        window.addEventListener('solvely:app-data-ready', syncAppearance)
+        window.addEventListener('solvely:theme-change', syncAppearance)
+        window.addEventListener('solvely:safe-area-change', syncAppearance)
+        window.addEventListener('solvely:safe-area-changed', syncAppearance)
+      })()
+    </script>
+    <script id="web-experiment-first-landing">
+      if ('false' === 'true') (function () {
+  try {
+    if (window.__WEB_EXPERIMENT_LANDING__) return
+    var key = 'web-experiment-first-facts-v1'
+    var allowed = ['utmSource', 'utmMedium', 'utmCampaign']
+    var safeValue = /^[a-zA-Z0-9_. -]{1,128}$/
+    var validPath = function (path) {
+      return typeof path === 'string' && path[0] === '/' && path.slice(0, 2) !== '//' && !/[?#]/.test(path) && !Array.from(path).some(function (char) { return char.charCodeAt(0) < 32 || char.charCodeAt(0) === 127 }) && new TextEncoder().encode(path).length <= 1024
+    }
+    var snapshot = null
+    try {
+      var saved = JSON.parse(window.sessionStorage.getItem(key) || 'null')
+      if (saved && saved.schemaVersion === 1 && validPath(saved.firstLandingPath) && saved.attributes && typeof saved.attributes === 'object' && !Array.isArray(saved.attributes) && Object.keys(saved.attributes).every(function (name) { return allowed.indexOf(name) !== -1 && typeof saved.attributes[name] === 'string' && safeValue.test(saved.attributes[name]) })) snapshot = { schemaVersion: 1, firstLandingPath: saved.firstLandingPath, attributes: saved.attributes }
+    } catch {}
+    if (!snapshot) {
+      var attributes = {}
+      var params = new URLSearchParams(location.search)
+      ;[['utm_source', 'utmSource'], ['utm_medium', 'utmMedium'], ['utm_campaign', 'utmCampaign']].forEach(function (pair) {
+        var value = params.get(pair[0])
+        if (value && safeValue.test(value)) attributes[pair[1]] = value
+      })
+      snapshot = { schemaVersion: 1, firstLandingPath: validPath(location.pathname) ? location.pathname : undefined, attributes: attributes }
+      try { window.sessionStorage.setItem(key, JSON.stringify(snapshot)) } catch {}
+    }
+    Object.freeze(snapshot.attributes)
+    window.__WEB_EXPERIMENT_LANDING__ = Object.freeze(snapshot)
+  } catch {}
+})()
+    </script>
+    <script id="experiments-sdk-preload">
+      if ('true' === 'true') (function (link) {
+        link.rel = 'preload'
+        link.as = 'fetch'
+        link.crossOrigin = 'anonymous'
+        // A token per document: WebKit answers a preload URL it has seen in the tab from memory
+        // whatever Cache-Control says. stub.mjs fetches window.__expSdkPreload, so it consumes this.
+        link.href = window.__expSdkPreload = 'https://api-web.solvely.ai'.replace(/\/+$/, '') + '/experiments/browser-payload?pl=' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+        document.head.appendChild(link)
+      })(document.createElement('link'))
+    </script>
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Solvely - Take a Picture Math Solver Online</title>
+    <meta name="description" content="Study Smarter with Solvely - Upload one question at a time by image to solve math and all other course questions.">
+    <meta name="keywords" content="Take a Picture Math Solver Online">
+    <meta name="google-site-verification" content="6SNj6SaAw3gUaTBeMFoZ6Hfqj93uCHvUOX-K6sbIbPg" />
+    <meta name="robots" content="noindex">
+    <!-- Inter weights are bundled locally by src/assets/style/inter-fonts.css. -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" as="style" onload="this.rel='stylesheet'" />
+    <!-- Poppins is self-hosted and registered in src/assets/style/fonts.css. -->
+    <link rel="preload" href="/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
+    <script>
+      MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)'],['\\\\(','\\\\)']],displayMath:[['$$','$$'],['\\[','\\]'],['\\\\[','\\\\]']]},svg:{fontCache:'global'},options:{enableMenu:false,ignoreHtmlClass:'no-mathjax'},startup:{typeset:false}}
+    </script>
+    <script id="prod-test-account-boot-check">
+      (function (w) {
+        w.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__ = false
+        try {
+          if (w.location.hostname !== 'solvely.ai') return
+          if (!w.localStorage.getItem('solvelyWebT')) return
+          var uid = w.localStorage.getItem('solvelyWebUid') || ''
+          var readEmail = function (key, uidField) {
+            try {
+              var raw = w.localStorage.getItem(key)
+              if (!raw) return ''
+              var obj = JSON.parse(raw)
+              if (!obj || typeof obj !== 'object') return ''
+              var email = typeof obj.email === 'string' ? obj.email.trim() : ''
+              if (!email) return ''
+              var candidateUid = typeof obj[uidField] === 'string' ? obj[uidField].trim() : ''
+              if (uid && candidateUid && candidateUid !== uid) return ''
+              return email
+            } catch (e) {
+              return ''
+            }
+          }
+          var email = (
+            readEmail('solvelyWebUserInfoCache', 'deviceId') ||
+            readEmail('solvelyWebFirebaseUserInfo', 'uid')
+          ).toLowerCase()
+          var at = email.lastIndexOf('@')
+          if (at <= 0 || email.indexOf('@') !== at) return
+          var domain = email.slice(at + 1)
+          w.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__ =
+            domain === 'solvely.ai' || domain === 'pandasofcaribbean.com'
+        } catch (e) {
+          w.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__ = false
+        }
+      })(window)
+    </script>
+    <script>
+      if (!window.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__) {
+        !function(w, d, s, u) {
+          if (w.oaiq) return;
+          var q = function() {
+            q.q.push(arguments);
+          };
+          q.q = [];
+          w.oaiq = q;
+          var j = d.createElement(s);
+          j.async = 1;
+          j.src = u;
+          var f = d.getElementsByTagName(s)[0];
+          f.parentNode.insertBefore(j, f);
+        }(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+
+        // OpenAI Ads Humanizer pixel：与落地页、web-server 付费转化（Web_In_App_Purchase）同一个 pixel，不再用 AIO pixel
+        window.oaiq("init", {
+          pixelId: "WpYKovDZqGhacp3s1ruXj1",
+          debug: false
+        });
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/main-9gHkrpfY.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/assets/lesson-loading-DKkoPVgl.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
+    <link rel="modulepreload" crossorigin href="/assets/appWebviewContext-Cr30DWzM.js">
+    <link rel="modulepreload" crossorigin href="/assets/runtime-core.esm-bundler-DcwkJQIB.js">
+    <link rel="modulepreload" crossorigin href="/assets/config-B68A5JMB.js">
+    <link rel="modulepreload" crossorigin href="/assets/loginReturn-CbjEJEtS.js">
+    <link rel="modulepreload" crossorigin href="/assets/index.esm2017-DVjXgC6E.js">
+    <link rel="modulepreload" crossorigin href="/assets/index.esm-rneSiJgB.js">
+    <link rel="modulepreload" crossorigin href="/assets/index.esm-D_7K0nWG.js">
+    <link rel="modulepreload" crossorigin href="/assets/_commonjsHelpers-CE1G-McA.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DTAEcBGX.js">
+    <link rel="modulepreload" crossorigin href="/assets/wordPackPaywallCopy-1jDtyhoK.js">
+    <link rel="modulepreload" crossorigin href="/assets/grammarCheck-C7YGitvr.js">
+    <link rel="modulepreload" crossorigin href="/assets/FoxLoading-x6N8qKJW.js">
+    <link rel="modulepreload" crossorigin href="/assets/lesson-page-BD1sFDc2.js">
+    <link rel="modulepreload" crossorigin href="/assets/_plugin-vue_export-helper-DlAUqK2U.js">
+    <link rel="modulepreload" crossorigin href="/assets/useAppToast-DW41tLnU.js">
+    <link rel="modulepreload" crossorigin href="/assets/writingPause-DSq08ucX.js">
+    <link rel="modulepreload" crossorigin href="/assets/retry-spinner-CWbsIFrZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/useGrammarCheckerResult-BmZwHQio.js">
+    <link rel="modulepreload" crossorigin href="/assets/authRecovery-JaY_hptu.js">
+    <link rel="modulepreload" crossorigin href="/assets/firstScreen-C1HufZtp.js">
+    <link rel="modulepreload" crossorigin href="/assets/appDownloadLink-CTL6Qn3r.js">
+    <link rel="modulepreload" crossorigin href="/assets/adjustReferrer-CJF9cQLQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DF1HO7AL.js">
+    <link rel="modulepreload" crossorigin href="/assets/isUndefined-DCTLXrZ8.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-CLCiuKxl.js">
+    <link rel="modulepreload" crossorigin href="/assets/metaPixelCore-CwGgFwfD.js">
+    <link rel="modulepreload" crossorigin href="/assets/openAiPixel-4EMKxzOH.js">
+    <link rel="modulepreload" crossorigin href="/assets/rewardfulPayment-Bh5Jg1nD.js">
+    <link rel="modulepreload" crossorigin href="/assets/microApp-v6D2-RND.js">
+    <link rel="stylesheet" crossorigin href="/assets/design-tokens-B4GepSm9.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-uNDvQiml.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-CwJoKGfO.css">
+    <meta name="solvely-build" content="480677549f">
+    <link rel="modulepreload" crossorigin href="/assets/core-CXrUj0yv.js">
+  </head>
+  <body class="h-full">
+    <div id="app" class="h-full"></div>
+    <script>
+      // App 内 Tutor 二级页（page 模式）的兜底返回：网页 8 秒还没挂上 Tutor 首页（脚本慢、白屏）时，
+      // 左上角放一个返回键，点了调 closeTutor 关掉二级页；首页挂载后由 AppTutorHome 移除（WAIO-2478）。
+      // 不依赖打包脚本，主脚本加载失败也能退出；Tab 模式和普通网页不放。
+      (function () {
+        try {
+          var data = window.__SOLVELY_APP_DATA__
+          var bridge = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.pocHybridCall
+          if (!data || data.env !== 'ios-webview' || data.container !== 'tutor' || data.presentationMode !== 'page' || !bridge) return
+          setTimeout(function () {
+            if (window.__APP_TUTOR_BOOTED__ || document.getElementById('app-tutor-boot-exit')) return
+            var button = document.createElement('button')
+            button.id = 'app-tutor-boot-exit'
+            button.type = 'button'
+            button.setAttribute('aria-label', 'Back')
+            // 兜底按钮同样遵守公共顶部归属；旧 iOS 缺少变量时沿用 env。
+            button.style.cssText = 'position:fixed;z-index:2147483647;top:calc(var(--app-safe-area-top, env(safe-area-inset-top,0px)) + 6px);left:10px;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:transparent;color:' + (data.uiTheme === 'dark' ? '#f1f3f5' : '#111') + ';display:grid;place-items:center;-webkit-tap-highlight-color:transparent'
+            button.innerHTML = '<svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M22.0713 16.1997L10.0713 16.1997" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M14.1211 11.1211L8.99979 16.2424L14.1211 21.3637" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+            button.onclick = function () {
+              bridge.postMessage({ method: 'closeTutor', params: {}, requestId: 'boot-exit-' + Date.now().toString(36) })
+            }
+            document.body.appendChild(button)
+          }, 8000)
+        } catch (error) {
+          // 兜底入口自身出错不能影响页面启动。
+        }
+      })()
+    </script>
+    <script>(function(w,d,t,r,u){var isTest=!!w.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__;try{delete w.__SOLVELY_PROD_TEST_ACCOUNT_BOOT__}catch(e){}w[u]=w[u]||[];if(isTest)return;var f,n,i;f=function(){var o={ti:"97110751", enableAutoSpaTracking: true};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");</script>
+    <script>(function(w,r){w._rwq=r;w[r]=w[r]||function(){(w[r].q=w[r].q||[]).push(arguments)}})(window,'rewardful');</script>
+    <script async src='https://r.wdfl.co/rw.js' data-rewardful='722e18'></script>
+    <script defer data-domain="solvely.ai" src="https://plausible.io/js/script.js"></script>
+    <!-- 首屏信号（WAIO-4937）：SPA 的 load 在入口包执行完就触发，那时首页 chunk 还没下载，按 load 推迟的脚本仍会和首页抢带宽。
+         首页内容挂载时 src/utils/firstScreen.mjs 发出 solvely:first-screen；其他页面没有这个信号，load 后 fallbackMs 兜底
+         （路由 chunk 常在 load 之后才注册，那时已 load 就直接从现在起算 fallbackMs）。/home 一定会发信号（含加载失败页），
+         兜底放宽到 20s，慢网下首页 chunk 晚到时不让延后资源提前和首页抢带宽（WAIO-4937 Review P2-1）。
+         按链接分开预热：?tool=tutor / ?tab=tutor 进 /home（白板投放）时不空闲预载 MathJax、mathpix（白板课前不用公式渲染，
+         把带宽留给课堂包）；解题、卡片等需要公式的组件照旧调用 __ensureMathpix / __ensureMathJax 立即加载。 -->
+    <script>
+      (function(){var done=false,onHome=false;try{var q=new URLSearchParams(location.search);var lt=['tool','tab'].map(function(k){return q.get(k)}).filter(function(v){return v&&/^(solve|solver|tutor|flashcards?|studySet|quiz|guide|studyGuide|mock|mockExam|exam|examPrep)$/.test(v)})[0];onHome=location.pathname==='/home';window.__tutorLanding=onHome&&lt==='tutor'}catch(e){window.__tutorLanding=false}window.__afterFirstScreen=function(fn,fallbackMs){var ran=false;function run(){if(ran)return;ran=true;fn()}if(done)return run();if(onHome)fallbackMs=Math.max(fallbackMs,20000);addEventListener('solvely:first-screen',run,{once:true});if(document.readyState==='complete')setTimeout(run,fallbackMs);else addEventListener('load',function(){if(!ran)setTimeout(run,fallbackMs)})};addEventListener('solvely:first-screen',function(){done=true},{once:true})})();
+    </script>
+    <!-- MathJax（tex-chtml，约 200KB）只有 JSXGraph 图表的公式标签要用，首屏不需要（WAIO-4937）：和 mathpix 一样 load 后
+         空闲时再下载（首页内容出现后，其他页面 load 后 4s）；图表调用 window.__ensureMathJax() 立即开始（src/components/chart/mathjaxLoader.mjs）。
+         下载失败时 mathJaxScriptLoadStatus 为 'error'，下一次调用重试；图表标签保持原文。
+         以前脚本在页面渲染前就跑完，启动时的整页扫描只碰到空的 #app；现在晚到，startup.typeset 关掉，只排版图表主动交给它的节点。 -->
+    <script>
+      (function(){var on=false;window.__ensureMathJax=function(){if(on)return;on=true;window.mathJaxScriptLoadStatus='loading';var s=document.createElement('script');s.id='MathJax-script';s.async=true;s.src='https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js';s.onload=function(){window.mathJaxScriptLoadStatus='success'};s.onerror=function(){on=false;s.remove();window.mathJaxScriptLoadStatus='error'};document.head.appendChild(s)};if(!window.__tutorLanding)window.__afterFirstScreen(function(){setTimeout(function(){window.requestIdleCallback?window.requestIdleCallback(window.__ensureMathJax,{timeout:3000}):window.__ensureMathJax()},2000)},4000)})();
+    </script>
+    <!-- Plotly for chart_steps_single: the script is downloaded and executed on the first chart (src/components/chart/plotlyLoader.mjs) -->
+    <link href="https://cdn.jsdelivr.net/npm/plotly.js@3.3.1/dist/plotly.min.css" rel="stylesheet">
+    <!-- mathpix（window.render）只有解题、卡片的公式渲染要用，首屏不需要：load 后 1s 再等主线程空闲才开始下载（最迟 load 后 3s；WAIO-4937 起改为首页内容出现后，其他页面 load 后 3s 再走这段等待），
+         不和入口 JS、首屏 chunk 抢带宽。要公式的组件调用 window.__ensureMathpix() 立即开始（src/components/solving/utils/mathpixReady.js）。
+         开始之前 mathpixScriptLoadStatus 保持 undefined，只有两个源都失败才是 'error'；mathpixLoadTime 口径不变，仍从页面解析到这里算起；
+         白板落地页不预载，按需开始时从开始下载算起，免得把停留在白板的时间算进下载耗时（WAIO-4937）。 -->
+    <script>
+      (function(){var c=0,t=Date.now(),on=false,u=['https://static.justsolvely.com/web-static/js/mathpix-markdown-lt@2.0.10.min.js','https://cdn.jsdelivr.net/npm/mathpix-markdown-it@2.0.10/es5/bundle.min.js'];function l(){var s=document.createElement('script');s.src=u[c];s.defer=true;s.onload=function(){window.loadMathJax();window.mathpixScriptLoadStatus='success';localStorage.setItem('mathpixLoadTime',((Date.now()-t)/1000).toFixed(2));localStorage.setItem('mathpixLoadAttempts',c+1)};s.onerror=function(){c++;if(c<u.length){s.remove();l()}else{window.mathpixScriptLoadStatus='error';localStorage.setItem('mathpixLoadAttempts',c)}};document.head.appendChild(s)}window.__ensureMathpix=function(){if(on)return;on=true;if(window.__tutorLanding)t=Date.now();l()};if(!window.__tutorLanding)window.__afterFirstScreen(function(){setTimeout(function(){window.requestIdleCallback?window.requestIdleCallback(window.__ensureMathpix,{timeout:2000}):window.__ensureMathpix()},1000)},3000)})();
+    </script>
+  </body>
+</html>

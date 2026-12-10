@@ -306,6 +306,30 @@ These are the primary evidence behind `docs/07-design-system.md`. Use them when 
 
 ---
 
+## 6b. `features/` — per-feature deep archives
+
+The top-level folders above are the *whole-app* view. `features/` holds **exhaustive, runnable-level reconstructions of one product feature at a time**: the native code, the shipped H5 frontend, the backend contract, the database, the assets, the UI/UX logic and the evidence, all in one place.
+
+| Feature | Folder | Contents |
+|---|---|---|
+| Whiteboard AI Tutor | `features/whiteboard-ai-tutor/` | native `AppWebActivity`/`AppWebFragment` container + `pocHybridCall` bridge + voice/paywall/images; the production Vue 3 SPA captured from `solvely.ai` (283 chunks, 35 MB) and its `whiteboard-tutor/` character media; the full `/tutor` REST + WebSocket contract; Room v14 `AiTutor` schema; manifest/string/endpoint evidence |
+
+Each feature folder has its own `README.md` written as an agent manual: what the feature is, every entry point, exact URLs and payloads, sequence diagrams, the asset inventory, what is missing and why, and step-by-step reuse instructions.
+
+**Rule for agents:** read the feature README *first* when the task is about that feature; fall back to `docs/` and `decompiled-source/` only when the feature folder points you there. Feature folders are self-contained and can be copied out of this repo as a starting point for a reimplementation.
+
+Start here:
+
+```
+features/whiteboard-ai-tutor/README.md          # full feature manual
+features/whiteboard-ai-tutor/frontend/README.md # container + H5 walkthrough
+features/whiteboard-ai-tutor/backend/api/README.md
+features/whiteboard-ai-tutor/backend/database/README.md
+features/whiteboard-ai-tutor/evidence/README.md # provenance + limitations
+```
+
+---
+
 ## 7. Task → where to look (some routing matrix for agents )
 
 | Goal | Start here | Then |
@@ -319,6 +343,7 @@ These are the primary evidence behind `docs/07-design-system.md`. Use them when 
 | Model the backend API | `docs/09` | `panda/app/network/**`, `panda/data/repository/**` |
 | Understand monetisation | `docs/06` | `app-assets/qonversion_android_fallbacks.json`, `panda/ui/vip/**`, `panda/ui/coins/**` |
 | Study the WebView bridge | `docs/02` | `com/mathsolvenow/web/**`, `app-assets/bridge/` |
+| Rebuild the Whiteboard AI Tutor | `features/whiteboard-ai-tutor/README.md` | `frontend/native/`, `frontend/h5/live/`, `backend/api/`, `backend/database/` |
 | Work with the mascot | `docs/12` | `app-assets/character/**`, `panda/app/service/PushBannerPresenter.java`, string `hi_im_solvi` |
 | Audit third-party SDKs | `resources/AndroidManifest.decoded.xml` | `sdk-source/**`, `resources/app_classes.txt` |
 | Find a UI component's real styling | `docs/11` | `evidence/native-ui/_styles.txt`, `_dimens.txt` |
